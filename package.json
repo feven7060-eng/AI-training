@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "autoprefixer": "latest",
+    "framer-motion": "^12.23.26",
     "lucide-react": "^0.560.0",
     "next": "latest",
     "postcss": "latest",

@@ -1,5 +1,5 @@
 // app/presentation/slides/Slide1.tsx
-import Image from 'next/image';
+import SlideHeader from '../components/SlideHeader';
 
 export default function Slide1({ isActive }: { isActive: boolean }) {
   return (
@@ -7,26 +7,7 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
       isActive ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-full'
     }`}>
       <div className="h-full flex flex-col">
-        {/* Header */}
-        <div className="flex items-center px-8 pt-2 pb-3 border-b-2 border-gray-200">
-          <div className="relative w-15 h-15 mr-8">
-            <Image
-              src="/logo.png"
-              alt="EAII Logo"
-              fill
-              className="object-contain"
-              priority
-            />
-          </div>
-          <div className="flex flex-col">
-            <div className="text-2xl font-bold text-blue-700">
-              Ethiopian Artificial Intelligence Institute
-            </div>
-            <div className="text-lg font-semibold text-orange-500">
-              Cybersecurity Division
-            </div>
-          </div>
-        </div>
+        <SlideHeader />
 
         {/* Main Content */}
         <div className="flex-1 flex flex-col items-center justify-center px-8 py-12">

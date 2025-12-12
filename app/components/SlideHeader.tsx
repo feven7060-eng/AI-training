@@ -17,8 +17,8 @@ export default function SlideHeader() {
         <div className="text-2xl font-bold text-blue-700">
           Ethiopian Artificial Intelligence Institute
         </div>
-        <div className="text-lg font-semibold text-orange-500">
-          Cybersecurity Division
+        <div className="text-lg font-bold text-orange-500">
+          Cyber and System Security Division
         </div>
       </div>
     </div>
