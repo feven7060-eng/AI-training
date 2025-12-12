@@ -8,8 +8,8 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
     }`}>
       <div className="h-full flex flex-col">
         {/* Header */}
-        <div className="flex items-center px-8 py-6 border-b-2 border-gray-200">
-          <div className="relative w-24 h-24 mr-8">
+        <div className="flex items-center px-8 pt-2 pb-3 border-b-2 border-gray-200">
+          <div className="relative w-15 h-15 mr-8">
             <Image
               src="/logo.png"
               alt="EAII Logo"
@@ -19,10 +19,10 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
             />
           </div>
           <div className="flex flex-col">
-            <div className="text-2xl md:text-3xl font-bold text-blue-600">
+            <div className="text-2xl font-bold text-blue-700">
               Ethiopian Artificial Intelligence Institute
             </div>
-            <div className="text-lg md:text-xl font-semibold text-orange-500 mt-2">
+            <div className="text-lg font-semibold text-orange-500">
               Cybersecurity Division
             </div>
           </div>
@@ -30,7 +30,7 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
 
         {/* Main Content */}
         <div className="flex-1 flex flex-col items-center justify-center px-8 py-12">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-blue-600 mb-4 text-center">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-blue-700 mb-4 text-center">
             Cyber Security and Dark Side of AI
           </h1>
           <div className="text-xl md:text-2xl text-orange-500 font-semibold mb-12">
@@ -41,10 +41,10 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
           <div className="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16 max-w-6xl mx-auto">
             {/* Good AI */}
             <div className="flex flex-col items-center p-8 rounded-2xl bg-white border-2 border-blue-500/30 hover:border-blue-500 hover:shadow-xl transition-all duration-300 w-full lg:w-1/3 max-w-md">
-              <div className="text-2xl font-bold text-blue-600 bg-blue-50 px-6 py-3 rounded-lg mb-6">
+              <div className="text-2xl font-bold text-blue-700 bg-blue-50 px-6 py-3 rounded-lg mb-6">
                 Good AI
               </div>
-              <div className="text-6xl text-blue-600 mb-6">
+              <div className="text-8xl text-blue-700 mb-6">
                 <i className="fas fa-shield-alt"></i>
               </div>
               <p className="text-lg text-gray-700 leading-relaxed text-center">
@@ -66,7 +66,7 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
               <div className="text-2xl font-bold text-red-600 bg-red-50 px-6 py-3 rounded-lg mb-6">
                 Bad AI
               </div>
-              <div className="text-6xl text-red-600 mb-6">
+              <div className="text-8xl text-red-600 mb-6">
                 <i className="fas fa-robot"></i>
               </div>
               <p className="text-lg text-gray-700 leading-relaxed text-center">

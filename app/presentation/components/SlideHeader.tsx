@@ -3,20 +3,21 @@ import Image from 'next/image';
 
 export default function SlideHeader() {
   return (
-    <div className="flex items-center px-8 py-6 border-b-2 border-gray-200">
-      <div className="relative w-20 h-20 mr-6">
+    <div className="flex items-center px-8 pt-2 pb-3 border-b-2 border-gray-200">
+      <div className="relative w-15 h-15 mr-8">
         <Image
           src="/logo.png"
           alt="EAII Logo"
           fill
           className="object-contain"
+          priority
         />
       </div>
       <div className="flex flex-col">
-        <div className="text-xl md:text-2xl font-bold text-blue-600">
+        <div className="text-2xl font-bold text-blue-700">
           Ethiopian Artificial Intelligence Institute
         </div>
-        <div className="text-base md:text-lg font-semibold text-orange-500 mt-1">
+        <div className="text-lg font-semibold text-orange-500">
           Cybersecurity Division
         </div>
       </div>
