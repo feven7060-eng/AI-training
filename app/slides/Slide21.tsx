@@ -45,7 +45,7 @@ export default function Slide21({ isActive }: { isActive: boolean }) {
       initial={{ opacity: 0 }}
       animate={isActive ? { opacity: 1 } : { opacity: 0 }}
       transition={{ duration: 0.5 }}
-      className="absolute inset-0"
+      className={`absolute inset-0 ${!isActive? "dispay-none" : ""}`}
     >
       <div className="h-screen flex flex-col bg-white">
         <SlideHeader />
