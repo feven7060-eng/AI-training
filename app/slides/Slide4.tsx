@@ -7,7 +7,7 @@ import { motion } from 'framer-motion';
 export default function Slide4({ isActive }: { isActive: boolean }) {
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
-      isActive ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-full'
+      isActive ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-full display-none'
     }`}>
       <div className="h-full flex flex-col bg-gradient-to-b from-white to-red-50">
         <SlideHeader />
