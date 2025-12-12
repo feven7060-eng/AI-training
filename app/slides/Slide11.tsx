@@ -76,7 +76,6 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
                 onPlay={handlePlay}
                 onPause={handlePause}
                 onEnded={handleEnded}
-                poster="/video-poster.jpg" // Optional: Add a poster image
               >
                 <source src="/tailgating.mp4" type="video/mp4" />
                 <track

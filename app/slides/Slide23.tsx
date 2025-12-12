@@ -76,7 +76,6 @@ export default function Slide23({ isActive }: { isActive: boolean }) {
                 onPlay={handlePlay}
                 onPause={handlePause}
                 onEnded={handleEnded}
-                poster="/video-poster.jpg" // Optional: Add a poster image
               >
                 <source src="/deepfake.mp4" type="video/mp4" />
                 <track
