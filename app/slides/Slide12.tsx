@@ -104,7 +104,7 @@ const passwordEssentials = [
 ];
 
 export default function Slide12({ isActive }: { isActive: boolean }) {
-  const [selectedEssential, setSelectedEssential] = useState<number | null>(1);
+  const [selectedEssential, setSelectedEssential] = useState<number>(1);
 
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
@@ -184,7 +184,7 @@ export default function Slide12({ isActive }: { isActive: boolean }) {
                   transition={{ duration: 0.5, delay: essential.id * 0.1 }}
                   whileHover={{ scale: 1.03 }}
                   className={`${essential.bgColor} rounded-xl p-6 md:p-8 shadow-lg border-t-4 ${essential.borderColor} transition-all ${
-                    selectedEssential === essential.id ? 'ring-2 ring-blue-400 ring-offset-2' : essential.id > 3? 'hidden':'invisible'
+                    selectedEssential === essential.id ? 'ring-2 ring-blue-400 ring-offset-2' : selectedEssential > 3? 'hidden':'invisible' 
                   }`}
                 >
                   <div className="text-center">
