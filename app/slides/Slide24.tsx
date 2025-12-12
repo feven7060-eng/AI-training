@@ -77,7 +77,7 @@ export default function Slide27({ isActive }: { isActive: boolean }) {
       initial={{ opacity: 0 }}
       animate={isActive ? { opacity: 1 } : { opacity: 0 }}
       transition={{ duration: 0.8 }}
-      className={`absolute inset-0 ${!isActive? "dispay-none" : ""}`}
+      className={`absolute inset-0 ${!isActive? "hidden" : ""}`}
     >
       <div className="h-screen flex flex-col bg-gradient-to-br from-blue-50 to-white">
         <SlideHeader />

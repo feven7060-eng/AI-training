@@ -91,7 +91,7 @@ export default function Slide19({ isActive }: { isActive: boolean }) {
       initial={{ opacity: 0, x: 100 }}
       animate={isActive ? { opacity: 1, x: 0 } : { opacity: 0, x: -100 }}
       transition={{ duration: 0.5 }}
-      className={`absolute inset-0 ${!isActive? "dispay-none" : ""}`}
+      className={`absolute inset-0 ${!isActive? "hidden" : ""}`}
     >
       <div className="h-screen flex flex-col bg-gradient-to-br from-gray-50 to-blue-50">
         <SlideHeader />
