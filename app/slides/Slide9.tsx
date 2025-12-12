@@ -167,7 +167,7 @@ export default function Slide9({ isActive }: { isActive: boolean }) {
                   transition={{ duration: 0.5, delay: stat.id * 0.1 }}
                   whileHover={{ scale: 1.03 }}
                   className={`bg-white rounded-xl p-6 md:p-8 shadow-lg border-t-4 border-red-600 transition-all ${
-                    selectedStat === stat.id ? 'ring-2 ring-red-400 ring-offset-2' : ''
+                    selectedStat === stat.id ? 'ring-2 ring-red-400 ring-offset-2' : 'invisible'
                   }`}
                 >
                   <div className="text-center">
