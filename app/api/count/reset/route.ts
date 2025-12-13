@@ -1,10 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { ResetCount } from '@/app/info/COUNT';
 
 const VALID_KEY = "sDHDu1h3uLPVIJGb94IFHA1hLdoHOXdSLihG0gZ9dvhJc4bCi5";
 
-export async function GET(request: NextRequest) {
+export function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams;
   const key = searchParams.get('key');
 
@@ -15,25 +14,10 @@ export async function GET(request: NextRequest) {
     );
   }
 
-  try {
-    const filePath = path.join(process.cwd(), 'app/info/count.txt');
-    
-    try {
-       fs.writeFileSync(filePath, "0");
-        return NextResponse.json({
-          success: true,
-          count: 0,
-          timestamp: new Date().toISOString()
-      });
-    } catch (error) {
-      throw error;
-    }
-
-  } catch (error) {
-    console.error('Error:', error);
-    return NextResponse.json(
-      { error: 'Internal server error' },
-      { status: 500 }
-    );
-  }
+  ResetCount();
+  return NextResponse.json({
+    success: true,
+    count: 0,
+    timestamp: new Date().toISOString()
+  });
 }
