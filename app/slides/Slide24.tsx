@@ -33,11 +33,11 @@ const takeaways = [
 ];
 
 const socialLinks = [
-  { name: "Twitter", icon: "fa-twitter", color: "#1da1f2" },
-  { name: "TikTok", icon: "fa-tiktok", color: "#000000" },
-  { name: "Facebook", icon: "fa-facebook", color: "#1877f2" },
-  { name: "YouTube", icon: "fa-youtube", color: "#ff0000" },
-  { name: "Telegram", icon: "fa-telegram", color: "#0088cc" }
+  { name: "Twitter", icon: "fa-twitter", color: "#1da1f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
+  { name: "TikTok", icon: "fa-tiktok", color: "#000000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
+  { name: "Facebook", icon: "fa-facebook", color: "#1877f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
+  { name: "YouTube", icon: "fa-youtube", color: "#ff0000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
+  { name: "Telegram", icon: "fa-telegram", color: "#0088cc", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" }
 ];
 
 export default function Slide27({ isActive }: { isActive: boolean }) {
@@ -182,7 +182,7 @@ export default function Slide27({ isActive }: { isActive: boolean }) {
                 {socialLinks.map((link, index) => (
                   <motion.a
                     key={link.name}
-                    href="#"
+                    href={link.href}
                     initial={{ opacity: 0, scale: 0, rotate: -180 }}
                     animate={showSocial ? { 
                       opacity: 1, 
