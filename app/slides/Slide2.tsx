@@ -38,7 +38,7 @@ const objectives = [
       "Best Practices",
       "Promote multi-factor authentication"
     ],
-    stats: "90% of cyber attacks include exploiting weak passwords"
+    stats: "81% of cyber attacks include exploiting weak passwords"
   },
   {
     id: 3,

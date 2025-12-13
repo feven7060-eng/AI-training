@@ -357,32 +357,6 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                 </motion.div>
               </div>
             </div>
-
-            {/* Background animated elements */}
-            <motion.div 
-              className="absolute inset-0 pointer-events-none z-0"
-              initial={{ opacity: 0 }}
-              animate={isActive ? { opacity: 0.1 } : {}}
-              transition={{ duration: 1 }}
-            >
-              {/* Animated background pattern */}
-              <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
-                    <motion.path 
-                      d="M 80 0 L 0 0 0 80" 
-                      fill="none" 
-                      stroke="currentColor" 
-                      strokeWidth="1"
-                      initial={{ pathLength: 0 }}
-                      animate={isActive ? { pathLength: 1 } : {}}
-                      transition={{ duration: 2, delay: 0.5 }}
-                    />
-                  </pattern>
-                </defs>
-                <rect width="100%" height="100%" fill="url(#grid)" className="text-blue-200"/>
-              </svg>
-            </motion.div>
           </div>
         </div>
       </div>
