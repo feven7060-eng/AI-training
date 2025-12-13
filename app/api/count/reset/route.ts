@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs';
+import path from 'path';
 
-const VALID_KEY = "1234";
+const VALID_KEY = "sDHDu1h3uLPVIJGb94IFHA1hLdoHOXdSLihG0gZ9dvhJc4bCi5";
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams;
@@ -15,11 +16,15 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    const filePath = "../../../information/count.txt";
+    const filePath = path.join(process.cwd(), 'app/info/count.txt');
     
     try {
        fs.writeFileSync(filePath, "0");
-      
+        return NextResponse.json({
+          success: true,
+          count: 0,
+          timestamp: new Date().toISOString()
+      });
     } catch (error) {
       throw error;
     }

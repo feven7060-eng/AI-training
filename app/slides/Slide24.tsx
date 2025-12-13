@@ -33,11 +33,11 @@ const takeaways = [
 ];
 
 const socialLinks = [
-  { name: "Twitter", icon: "fa-twitter", color: "#1da1f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
-  { name: "TikTok", icon: "fa-tiktok", color: "#000000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
-  { name: "Facebook", icon: "fa-facebook", color: "#1877f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
-  { name: "YouTube", icon: "fa-youtube", color: "#ff0000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" },
-  { name: "Telegram", icon: "fa-telegram", color: "#0088cc", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com" }
+  { name: "Twitter", icon: "fa-twitter", color: "#1da1f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com/EthiopianAII" },
+  { name: "TikTok", icon: "fa-tiktok", color: "#000000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://www.tiktok.com/tag/eaii" },
+  { name: "Facebook", icon: "fa-facebook", color: "#1877f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://www.facebook.com/ArtificialIntelligenceInstituteOfficial/" },
+  { name: "YouTube", icon: "fa-youtube", color: "#ff0000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://www.youtube.com/c/EthiopianArtificialIntelligenceInstitute" },
+  { name: "Telegram", icon: "fa-telegram", color: "#0088cc", href: "https://eaii-coss.vercel.app/api/count?redirect=https://t.me/s/EthiopianAII" }
 ];
 
 export default function Slide27({ isActive }: { isActive: boolean }) {
