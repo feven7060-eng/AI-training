@@ -19,17 +19,6 @@ const threatCategories = [
   },
   {
     id: 2,
-    name: "APT",
-    icon: "fas fa-user-ninja",
-    color: "blue",
-    description: "Long-term targeted attacks by skilled adversaries",
-    details: "Advanced Persistent Threats are sophisticated, long-term cyber attacks where intruders establish a presence in a network to steal data over extended periods. Often state-sponsored or organized crime groups.",
-    examples: ["APT29 (Cozy Bear)", "APT28 (Fancy Bear)", "Lazarus Group"],
-    impact: "Intellectual property theft, espionage, data exfiltration",
-    prevention: "Network segmentation, behavior monitoring, threat intelligence"
-  },
-  {
-    id: 3,
     name: "Trojan",
     icon: "fas fa-gift",
     color: "orange",
@@ -40,29 +29,29 @@ const threatCategories = [
     prevention: "Verify software sources, use application whitelisting"
   },
   {
-    id: 4,
-    name: "Virus",
-    icon: "fas fa-biohazard",
+    id: 3,
+    name: "Key Logger",
+    icon: "fas fa-keyboard",
     color: "red",
-    description: "Self-replicating malware that infects other files",
-    details: "Viruses attach themselves to clean files and spread throughout computer systems, infecting other files. They require human action to propagate (like opening an infected file).",
-    examples: ["ILOVEYOU", "Melissa", "Sasser"],
-    impact: "File corruption, system crashes, data loss",
-    prevention: "Antivirus software, regular scans, user education"
+    description: "Records keystrokes to capture sensitive information",
+    details: "Keyloggers monitor and record every keystroke made on a computer. They are often used to steal passwords, credit card numbers, and other sensitive data without the user's knowledge.",
+    examples: ["Spyrix", "Refog", "Ardamax"],
+    impact: "Credential theft, identity theft, financial loss",
+    prevention: "Anti-malware software, regular system scans"
+  },
+  {
+    id: 4,
+    name: "Spyware",
+    icon: "fas fa-user-ninja",
+    color: "blue",
+    description: "Stealthily monitors user activity and collects data",
+    details: "Spyware is designed to secretly monitor user activity and collect information such as browsing habits, login credentials, and personal data. It often operates without the user's consent.",
+    examples: ["CoolWebSearch", "Gator", "FinSpy"],
+    impact: "Privacy invasion, data theft, unauthorized monitoring",
+    prevention: "Regular software updates, anti-spyware tools"
   },
   {
     id: 5,
-    name: "Rootkit",
-    icon: "fas fa-eye-slash",
-    color: "red",
-    description: "Hides malware deep within system components",
-    details: "Rootkits are designed to hide the existence of other malware by modifying the operating system. They provide attackers with privileged access while remaining undetected.",
-    examples: ["TDSS", "ZeroAccess", "Necurs"],
-    impact: "Persistent access, difficult detection, system compromise",
-    prevention: "Secure boot, memory integrity checks, behavior analysis"
-  },
-  {
-    id: 6,
     name: "Social Engineering",
     icon: "fas fa-question",
     color: "blue",
@@ -108,7 +97,7 @@ export default function Slide3({ isActive }: { isActive: boolean }) {
               transition={{ duration: 0.8 }}
               className="mb-8 md:mb-12"
             >
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 md:gap-4">
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 md:gap-4">
                 {threatCategories.map((threat, index) => (
                   <motion.button
                     key={threat.id}
