@@ -10,6 +10,7 @@ import dynamic from 'next/dynamic';
 // Import individual slides
 import Slide1 from './slides/Slide1';
 import Slide2 from './slides/Slide2';
+import Slide2_2 from './slides/Slide2.2';
 import Slide3 from './slides/Slide3';
 import Slide4 from './slides/Slide4';
 import Slide5 from './slides/Slide5';
@@ -36,7 +37,7 @@ import Slide24 from './slides/Slide24';
 // import Slide26 from './slides/Slide26';
 // import Slide27 from './slides/Slide27';
 
-const TOTAL_SLIDES = 24;
+const TOTAL_SLIDES = 25;
 
 export default function PresentationPage() {
   const [currentSlide, setCurrentSlide] = useState(1);
@@ -141,72 +142,75 @@ export default function PresentationPage() {
         
         {/* Slide 2 */}
         <Slide2 isActive={currentSlide === 2} />
+
+        {/* Slide 2.2 */}
+        <Slide2_2 isActive={currentSlide === 2 + 1} />
         
         {/* Slide 3 */}
-        <Slide3 isActive={currentSlide === 3} />
+        <Slide3 isActive={currentSlide === 3 + 1} />
         
         {/* Slide 4 */}
-        <Slide4 isActive={currentSlide === 4} />
+        <Slide4 isActive={currentSlide === 4 + 1} />
         
         {/* Slide 5 */}
-        <Slide5 isActive={currentSlide === 5} />
+        <Slide5 isActive={currentSlide === 5 + 1} />
         
         {/* Slide 6 */}
-        <Slide6 isActive={currentSlide === 6} />
+        <Slide6 isActive={currentSlide === 6 + 1} />
         
         {/* Slide 7 */}
-        <Slide7 isActive={currentSlide === 7} />
+        <Slide7 isActive={currentSlide === 7 + 1} />
         
         {/* Slide 8 */}
-        <Slide8 isActive={currentSlide === 8} />
+        <Slide8 isActive={currentSlide === 8 + 1} />
         
         {/* Slide 9 */}
-        <Slide9 isActive={currentSlide === 9} />
+        <Slide9 isActive={currentSlide === 9 + 1} />
         
         {/* Slide 10 */}
-        <Slide10 isActive={currentSlide === 10} />
+        <Slide10 isActive={currentSlide === 10 + 1} />
         
         {/* Slide 11 */}
-        <Slide11 isActive={currentSlide === 11} />
+        <Slide11 isActive={currentSlide === 11 + 1} />
         
         {/* Slide 12 */}
-        <Slide12 isActive={currentSlide === 12} />
+        <Slide12 isActive={currentSlide === 12 + 1} />
         
         {/* Slide 13 */}
-        <Slide13 isActive={currentSlide === 13} />
+        <Slide13 isActive={currentSlide === 13 + 1} />
         
         {/* Slide 14 */}
-        <Slide14 isActive={currentSlide === 14} />
+        <Slide14 isActive={currentSlide === 14 + 1} />
         
         {/* Slide 15 */}
-        <Slide15 isActive={currentSlide === 15} />
+        <Slide15 isActive={currentSlide === 15 + 1} />
         
         {/* Slide 16 */}
-        <Slide16 isActive={currentSlide === 16} />
+        <Slide16 isActive={currentSlide === 16 + 1} />
         
         {/* Slide 17 */}
-        <Slide17 isActive={currentSlide === 17} />
+        <Slide17 isActive={currentSlide === 17 + 1} />
         
         {/* Slide 18 */}
-        <Slide18 isActive={currentSlide === 18} />
+        <Slide18 isActive={currentSlide === 18 + 1} />
         
         {/* Slide 19 */}
-        <Slide19 isActive={currentSlide === 19} />
+        <Slide19 isActive={currentSlide === 19 + 1} />
         
         {/* Slide 20 */}
-        <Slide20 isActive={currentSlide === 20} />
+        <Slide20 isActive={currentSlide === 20 + 1} />
         
         {/* Slide 21 */}
-        <Slide21 isActive={currentSlide === 21} />
+        <Slide21 isActive={currentSlide === 21 + 1} />
         
         {/* Slide 22 */}
-        <Slide22 isActive={currentSlide === 22} />
+        <Slide22 isActive={currentSlide === 22 + 1} />
         
         {/* Slide 23 */}
-        <Slide23 isActive={currentSlide === 23} />
+        <Slide23 isActive={currentSlide === 23 + 1} />
         
         {/* Slide 24 */}
-        <Slide24 isActive={currentSlide === 24} />
+        <Slide24 isActive={currentSlide === 24 + 1} />
         
         {/* Slide 25 */}
         {/* <Slide25 isActive={currentSlide === 25} /> */}

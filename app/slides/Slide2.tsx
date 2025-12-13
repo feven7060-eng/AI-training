@@ -11,49 +11,66 @@ const objectives = [
     number: "1",
     title: "Social Engineering Threats",
     icon: "fas fa-user-secret",
-    color: "text-red-600",
-    bgColor: "bg-red-50",
+    color: "text-green-600",
+    bgColor: "bg-green-50",
     shortDesc: "Human manipulation techniques exploiting psychology",
-    detailedDesc: "Understand how attackers exploit human psychology through phishing, pretexting, baiting, and other social engineering tactics. Learn defense strategies including security awareness training, verification protocols, and creating a security-conscious culture.",
+    detailedDesc: "Understand how attackers exploit human psychology through social engineering tactics and learn defense strategies.",
     keyPoints: [
       "Identify common social engineering tactics",
       "Recognize psychological triggers used by attackers",
-      "Implement effective employee training programs",
+      "Implement effective security measures",
       "Establish verification procedures for sensitive requests"
     ],
     stats: "91% of cyber attacks start with social engineering"
   },
-  {
+    {
     id: 2,
     number: "2",
-    title: "AI for Leadership",
-    icon: "fas fa-robot",
-    color: "text-blue-600",
-    bgColor: "bg-blue-50",
-    shortDesc: "Strategic AI integration for leadership",
-    detailedDesc: "Explore how AI can enhance executive decision-making, risk assessment, and strategic planning. Understand responsible AI implementation, ethical considerations, and frameworks for integrating AI tools into leadership processes.",
+    title: "Password Security",
+    icon: "fas fa-lock",
+    color: "text-red-600",
+    bgColor: "bg-red-50",
+    shortDesc: "Password vulnerabilities and protection strategies",
+    detailedDesc: "Understand how password vulnerabilities are exploited and learn effective protection strategies.",
     keyPoints: [
-      "AI-powered decision support systems",
-      "Risk prediction and analysis tools",
-      "Ethical AI frameworks for leadership",
-      "Integration with existing business processes"
+      "Password Protection Strategies",
+      "Recogonize",
+      "Best Practices",
+      "Promote multi-factor authentication"
     ],
-    stats: "AI can improve decision accuracy by 40%"
+    stats: "90% of cyber attacks include exploiting weak passwords"
   },
   {
     id: 3,
     number: "3",
+    title: "Artificial Intelligence Security",
+    icon: "fas fa-robot",
+    color: "text-blue-600",
+    bgColor: "bg-blue-50",
+    shortDesc: "AI security and Leadership decision-makings",
+    detailedDesc: "Explore how AI can endanger and empower leadership decision-making in cybersecurity contexts.",
+    keyPoints: [
+      "Risk of AI-driven misinformation",
+      "Risk of AI-driven decision-making",
+      "Implementing AI security frameworks",
+      "Establishing Verficiation protocols for AI outputs"
+    ],
+    stats: "AI can improve decision accuracy by 40%"
+  },
+  {
+    id: 4,
+    number: "4",
     title: "Dark Side of AI",
     icon: "fas fa-skull-crossbones",
     color: "text-red-600",
     bgColor: "bg-red-50",
-    shortDesc: "Malicious AI applications and adversarial threats",
-    detailedDesc: "Examine the risks posed by AI in cyber attacks, including automated phishing, deepfakes, AI-powered malware, and adversarial machine learning. Develop strategies to defend against AI-enhanced threats.",
+    shortDesc: "Deepfake and Impersonation Attacks",
+    detailedDesc: "Delve into the dark side of AI, focusing on deepfake technology and impersonation attacks that threaten cybersecurity.",
     keyPoints: [
-      "AI-generated phishing and social engineering",
-      "Deepfake technology and impersonation attacks",
-      "Automated vulnerability discovery and exploitation",
-      "Defensive strategies against AI-powered threats"
+      "Deepfake generation techniques",
+      "Impersonation attack methods",
+      "Implementing detection tools",
+      "Raising awareness and training"
     ],
     stats: "AI-powered attacks have increased by 300% since 2020"
   }
