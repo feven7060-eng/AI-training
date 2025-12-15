@@ -42,15 +42,6 @@ const executiveRules = [
     icon: "fa-user-group",
     examples: ["CFO + CEO approval", "CTO + Security review", "Legal + Compliance sign-off"]
   },
-  {
-    id: 5,
-    number: 5,
-    title: "Continuous Training & Auditing",
-    description: "Regular security awareness training specific to AI risks. Monthly audits of executive AI usage patterns.",
-    color: "#d81b60",
-    icon: "fa-graduation-cap",
-    examples: ["Quarterly AI security training", "Monthly usage reports", "Annual policy review", "Incident simulations"]
-  }
 ];
 
 export default function Slide19({ isActive }: { isActive: boolean }) {
@@ -114,12 +105,12 @@ export default function Slide19({ isActive }: { isActive: boolean }) {
                   } : {}}
                   transition={{ duration: 2, repeat: Infinity, delay: 0.5 }}
                 ></motion.i>
-                5 Essential Executive LLM Security Rules
+                4 Essential Executive LLM Security Rules
               </h3>
             </motion.div>
 
             {/* Rules Container - Scrollable */}
-            <div className="flex-1 overflow-hidden pb-8">
+            <div className="flex-1 overflow-hidden pb-8 pt-8">
               <div className="space-y-6 max-w-4xl mx-auto">
                 {executiveRules.map((rule, index) => (
                   <motion.div

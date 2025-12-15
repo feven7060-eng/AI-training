@@ -46,26 +46,6 @@ const passwordManagers = [
       { name: "Security", level: 96 }
     ]
   },
-  {
-    id: 3,
-    name: "Enterprise Features",
-    icon: "fa-users-gear",
-    color: "#ff6b35",
-    description: "Centralized administration, team sharing, and security auditing",
-    benefits: [
-      "Admin controls",
-      "Usage reports",
-      "Emergency access",
-      "Team sharing",
-      "Compliance auditing"
-    ],
-    features: [
-      { name: "Admin Control", level: 95 },
-      { name: "Reporting", level: 88 },
-      { name: "Security", level: 92 },
-      { name: "Compliance", level: 94 }
-    ]
-  }
 ];
 
 const generatedPasswords = [
@@ -178,49 +158,11 @@ export default function Slide15({ isActive }: { isActive: boolean }) {
     <div className={`absolute inset-0 transition-all duration-500 ${
       isActive ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-full hidden'
     }`}>
-      <div className="h-full overflow-scroll flex flex-col bg-gradient-to-br from-blue-50 to-green-50">
+      <div className="h-full overflow-hidden flex flex-col bg-gradient-to-br from-blue-50 to-green-50">
         <SlideHeader />
         
         <div className="flex-1 px-4 md:px-8 py-6">
           <div className="max-w-7xl mx-auto h-full flex flex-col">
-            {/* Title */}
-            <motion.div 
-              initial={{ opacity: 0, y: -20 }}
-              animate={isActive ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5 }}
-              className="text-center mb-6"
-            >
-              <h2 className="text-3xl md:text-4xl font-bold text-blue-800 mb-2">
-                <i className="fas fa-vault mr-3"></i>
-                Password Managers & Generators
-              </h2>
-              <p className="text-xl text-gray-700">
-                Enterprise solutions for secure password management and generation
-              </p>
-            </motion.div>
-
-            {/* Animated Vault Icon */}
-            <motion.div 
-              initial={{ scale: 0, rotate: -180 }}
-              animate={isActive ? { scale: 1, rotate: 0 } : {}}
-              transition={{ duration: 0.8, type: "spring" }}
-              className="flex justify-center mb-8"
-            >
-              <div className="relative">
-                <i 
-                  className="fas fa-vault text-8xl"
-                  style={{ color: '#0056b3' }}
-                ></i>
-                <motion.div
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-                  className="absolute inset-0 flex items-center justify-center"
-                >
-                  <i className="fas fa-shield-alt text-4xl text-green-500"></i>
-                </motion.div>
-              </div>
-            </motion.div>
-
             {/* Solutions Selection */}
             <motion.div 
               initial={{ opacity: 0 }}
@@ -233,7 +175,7 @@ export default function Slide15({ isActive }: { isActive: boolean }) {
                 Password Management Ecosystem
               </h3>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
                 {passwordManagers.map((solution, index) => (
                   <motion.button
                     key={solution.id}
@@ -507,73 +449,8 @@ export default function Slide15({ isActive }: { isActive: boolean }) {
                     </div>
                   </div>
                 </div>
-
-                {/* Example Passwords */}
-                <div className="bg-white rounded-2xl shadow-xl p-6">
-                  <h4 className="font-bold text-gray-800 mb-4 flex items-center">
-                    <i className="fas fa-list-alt mr-2" style={{ color: '#ff6b35' }}></i>
-                    Example Strong Passwords
-                  </h4>
-                  <div className="space-y-3">
-                    {generatedPasswords.map((pw, index) => (
-                      <motion.div
-                        key={index}
-                        initial={{ opacity: 0, x: 20 }}
-                        animate={isActive ? { opacity: 1, x: 0 } : {}}
-                        transition={{ duration: 0.3, delay: 1 + (index * 0.1) }}
-                        className="flex items-center justify-between p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
-                      >
-                        <div>
-                          <span className="font-mono text-gray-800">{pw.password}</span>
-                          <div className="text-sm text-gray-600 mt-1">
-                            Crack time: <span className="font-bold">{pw.timeToCrack}</span>
-                          </div>
-                        </div>
-                        <div className={`px-3 py-1 rounded-full text-sm font-bold ${
-                          pw.strength >= 90 ? 'bg-green-100 text-green-800' :
-                          pw.strength >= 80 ? 'bg-blue-100 text-blue-800' :
-                          'bg-yellow-100 text-yellow-800'
-                        }`}>
-                          {pw.strength}%
-                        </div>
-                      </motion.div>
-                    ))}
-                  </div>
-                </div>
               </motion.div>
             </div>
-
-            {/* Bottom Info */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={isActive ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: 1.2 }}
-              className="mt-6 bg-gradient-to-r from-blue-600 to-green-600 text-white p-4 rounded-xl"
-            >
-              <div className="flex flex-col md:flex-row items-center justify-between">
-                <div className="mb-4 md:mb-0">
-                  <h4 className="font-bold text-lg mb-1">
-                    <i className="fas fa-chart-line mr-2"></i>
-                    Enterprise Adoption Benefits
-                  </h4>
-                  <p className="text-blue-100">Reduces password-related breaches by 85%</p>
-                </div>
-                <div className="flex space-x-6">
-                  <div className="text-center">
-                    <div className="text-2xl font-black">70%</div>
-                    <p className="text-sm text-blue-100">Reduction in helpdesk calls</p>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-2xl font-black">92%</div>
-                    <p className="text-sm text-blue-100">Password policy compliance</p>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-2xl font-black">$150K</div>
-                    <p className="text-sm text-blue-100">Annual savings per 1k employees</p>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
           </div>
         </div>
       </div>

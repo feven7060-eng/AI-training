@@ -13,7 +13,7 @@ const phishingStats = [
     icon: "fas fa-chart-line",
     color: "text-red-600",
     bgColor: "bg-red-50",
-    mainStat: "91%",
+    mainStat: "36%",
     subText: "of all cyber attacks start with phishing",
     detailedDesc: "Phishing remains the #1 attack vector, accounting for 91% of all cyber attacks globally. This includes both targeted spear phishing and broad spam campaigns. Email remains the primary delivery method (96%), with mobile phishing growing at 85% annually.",
     keyPoints: [
@@ -49,7 +49,7 @@ const phishingStats = [
     icon: "fas fa-dollar-sign",
     color: "text-red-600",
     bgColor: "bg-red-50",
-    mainStat: "$4.65M",
+    mainStat: "$4.88M",
     subText: "average cost of phishing attack",
     detailedDesc: "The average cost of a phishing attack has risen to $4.65 million per incident. This includes direct financial loss, business disruption, recovery costs, and reputational damage. Ransomware attacks via phishing average $1.85 million in ransom demands.",
     keyPoints: [

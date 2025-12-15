@@ -13,15 +13,18 @@ const weakPasswords = [
   { password: "123456789", uses: "3.1 million", timeToCrack: "0.000003s", color: "#e64a19" },
 ];
 
-const businessStats = [
-  { id: 1, title: "Password Reuse", percentage: "70%", description: "Reuse passwords between work & personal", impact: "High", color: "#0056b3" },
-  { id: 2, title: "Password Sharing", percentage: "45%", description: "Share credentials with colleagues", impact: "Medium", color: "#1976d2" },
-  { id: 3, title: "Reset Costs", cost: "$180", description: "Per employee annually", impact: "Financial", color: "#2196f3" },
-  { id: 4, title: "Breach Time", time: "2.5 hours", description: "Average time to discover a breach", impact: "Critical", color: "#1565c0" },
+
+const strongPassword = [
+  { password: "Tr0ub4d0r&3", uses: "?", timeToCrack: "3 Years", color: "#00FF7F" },
+  { password: "cX7#9mL$2qZ!", uses: "?", timeToCrack: "Centuries", color: "#00FF7F" },
+  { password: "W4t3rF@llM0un7@in", uses: "?", timeToCrack: "Milennia", color: "#90EE90" },
+  { password: "P@ssw0rdM@n@g3r!", uses: "?", timeToCrack: "Decades", color: "#228B22" },
+  { password: "B1gD0g$RunF@st", uses: "?", timeToCrack: "50 Years", color: "#228B22" },
 ];
 
 export default function Slide14({ isActive }: { isActive: boolean }) {
   const [selectedPassword, setSelectedPassword] = useState(0);
+  const [selectedPassword2, setSelectedPassword2] = useState(0);
   const [selectedStat, setSelectedStat] = useState(0);
   const [hackProgress, setHackProgress] = useState(0);
   const [isHacking, setIsHacking] = useState(false);
@@ -187,95 +190,62 @@ export default function Slide14({ isActive }: { isActive: boolean }) {
                 </div>
               </motion.div>
 
-              {/* Right Column - Business Impact */}
-              <motion.div 
-                initial={{ opacity: 0, x: 50 }}
+                    <motion.div 
+                initial={{ opacity: 0, x: -50 }}
                 animate={isActive ? { opacity: 1, x: 0 } : {}}
-                transition={{ duration: 0.5, delay: 0.3 }}
-                className="bg-white rounded-2xl shadow-xl p-6 border-t-4"
-                style={{ borderColor: '#0056b3' }}
+                transition={{ duration: 0.5, delay: 0.2 }}
+                className="bg-white rounded-2xl shadow-xl p-6 border-t-4 text-green-700 bg-green-800 border-green-800"
               >
-                <h3 className="text-2xl font-bold flex items-center mb-6" style={{ color: '#0056b3' }}>
-                  <i className="fas fa-business-time mr-3"></i>
-                  Business Impact Statistics
-                </h3>
+                <div className="flex items-center justify-between mb-6">
+                  <h3 className="text-2xl font-bold flex items-center text-green-700">
+                    <i className="fas fa-chart-pie mr-3"></i>
+                    Example for Strong Passwords
+                  </h3>
+                </div>
 
-                {/* Stats Grid */}
-                <div className="grid grid-cols-2 gap-4 mb-8">
-                  {businessStats.map((stat, index) => (
+                {/* Password List */}
+                <div className="space-y-4">
+                  {strongPassword.map((pw, index) => (
                     <motion.button
-                      key={stat.id}
-                      onClick={() => setSelectedStat(index)}
-                      initial={{ opacity: 0, scale: 0.9 }}
-                      animate={isActive ? { opacity: 1, scale: 1 } : {}}
-                      transition={{ duration: 0.3, delay: 0.4 + (index * 0.1) }}
-                      className={`p-4 rounded-xl transition-all transform hover:scale-105 ${
-                        selectedStat === index 
-                          ? 'ring-2 ring-blue-500 shadow-lg' 
+                      key={index}
+                      onClick={() => setSelectedPassword2(index)}
+                      initial={{ opacity: 0, x: -20 }}
+                      animate={isActive ? { opacity: 1, x: 0 } : {}}
+                      transition={{ duration: 0.3, delay: index * 0.1 }}
+                      className={`w-full p-4 rounded-xl transition-all transform hover:-translate-y-1 ${
+                        selectedPassword2 === index 
+                          ? 'ring-2 ring-green-500 shadow-lg' 
                           : 'hover:shadow-md'
                       }`}
                       style={{ 
-                        backgroundColor: selectedStat === index ? `${stat.color}15` : '#f8f9fa',
-                        border: `1px solid ${stat.color}40`
+                        backgroundColor: selectedPassword2 === index ? `${pw.color}15` : '#f8f9fa',
+                        borderLeft: `4px solid ${pw.color}`
                       }}
                     >
-                      <div className="text-center">
-                        <div 
-                          className="text-3xl md:text-4xl font-black mb-2"
-                          style={{ color: stat.color }}
-                        >
-                          {stat.percentage || stat.cost || stat.time}
+                      <div className="flex items-center justify-between">
+                        <div className="text-left">
+                          <div className="flex items-center mb-1">
+                            <span className="text-lg font-bold text-gray-900 mr-3">{index + 1}.</span>
+                            <span className="font-mono text-xl font-bold text-gray-900">{pw.password}</span>
+                          </div>
+                          <div className="text-gray-600">
+                            <span>
+                              <i className="fas fa-clock mr-1"></i>
+                              Cracks in {pw.timeToCrack}
+                            </span>
+                          </div>
                         </div>
-                        <h4 className="font-bold text-gray-800 mb-1">{stat.title}</h4>
-                        <p className="text-sm text-gray-600">{stat.description}</p>
-                        <div className={`mt-2 text-xs px-2 py-1 rounded-full inline-block ${
-                          stat.impact === 'Critical' ? 'bg-red-100 text-red-800' :
-                          stat.impact === 'High' ? 'bg-orange-100 text-orange-800' :
-                          stat.impact === 'Financial' ? 'bg-blue-100 text-blue-800' :
-                          'bg-yellow-100 text-yellow-800'
+                        <div className={`px-3 py-1 rounded-full text-sm font-bold ${
+                          pw.timeToCrack === '0.000001s' ? 'bg-green-100 text-green-800' :
+                          pw.timeToCrack === '0.01s' ? 'bg-green-100 text-green-800' :
+                          'bg-green-100 text-green-800'
                         }`}>
-                          {stat.impact} Impact
+                          {pw.timeToCrack}
                         </div>
                       </div>
                     </motion.button>
                   ))}
                 </div>
-
-                {/* Detailed Impact Analysis */}
-                <motion.div
-                  initial={{ opacity: 0 }}
-                  animate={isActive ? { opacity: 1 } : {}}
-                  transition={{ duration: 0.5, delay: 0.8 }}
-                  className="space-y-6"
-                >
-                  {/* Financial Impact */}
-                  <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
-                    <h4 className="font-bold text-blue-800 mb-3 flex items-center">
-                      <i className="fas fa-dollar-sign mr-2"></i>
-                      Financial Consequences
-                    </h4>
-                    <div className="space-y-3">
-                      <div className="flex items-center justify-between">
-                        <span className="text-gray-700">Password reset helpdesk calls</span>
-                        <span className="font-bold text-blue-700">$50/call</span>
-                      </div>
-                      <div className="flex items-center justify-between">
-                        <span className="text-gray-700">Productivity loss per reset</span>
-                        <span className="font-bold text-blue-700">30 minutes</span>
-                      </div>
-                      <div className="flex items-center justify-between">
-                        <span className="text-gray-700">IT admin time</span>
-                        <span className="font-bold text-blue-700">$45/hour</span>
-                      </div>
-                      <div className="pt-2 border-t border-blue-200">
-                        <div className="flex items-center justify-between font-bold text-lg">
-                          <span className="text-gray-800">Annual cost per employee</span>
-                          <span className="text-blue-800">≈ $180</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>        
-                </motion.div>
               </motion.div>
             </div>
           </div>

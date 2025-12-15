@@ -36,23 +36,6 @@ const commonIssues = [
   }
 ];
 
-const passwordExamples = {
-  weak: [
-    "password123",
-    "qwerty123",
-    "welcome2024",
-    "letmein",
-    "admin123"
-  ],
-  strong: [
-    "Tr0ub4d0r&3",
-    "cX7#9mL$2qZ!",
-    "W4t3rF@llM0un7@in",
-    "P@ssw0rdM@n@g3r!",
-    "B1gD0g$RunF@st"
-  ]
-};
-
 export default function Slide13({ isActive }: { isActive: boolean }) {
   const [activeIssue, setActiveIssue] = useState(0);
   const [testPassword, setTestPassword] = useState("");
@@ -99,7 +82,9 @@ export default function Slide13({ isActive }: { isActive: boolean }) {
   };
 
   useEffect(() => {
-    checkPasswordStrength(testPassword);
+    setTimeout(() => {
+        checkPasswordStrength(testPassword);
+    },0);
   }, [testPassword]);
 
   return (
@@ -220,32 +205,6 @@ export default function Slide13({ isActive }: { isActive: boolean }) {
                     Symbols
                   </div>
                 </div>
-              </div>
-            </div>
-
-            {/* Examples */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="bg-red-50 p-4 rounded-lg">
-                <h5 className="font-bold text-red-600 mb-3">
-                  <i className="fas fa-times-circle mr-2"></i>
-                  Weak Examples (Avoid)
-                </h5>
-                <ul className="space-y-2">
-                  {passwordExamples.weak.map((pw, i) => (
-                    <li key={i} className="font-mono text-gray-700">{pw}</li>
-                  ))}
-                </ul>
-              </div>
-              <div className="bg-green-50 p-4 rounded-lg">
-                <h5 className="font-bold text-green-600 mb-3">
-                  <i className="fas fa-check-circle mr-2"></i>
-                  Strong Examples
-                </h5>
-                <ul className="space-y-2">
-                  {passwordExamples.strong.map((pw, i) => (
-                    <li key={i} className="font-mono text-gray-700">{pw}</li>
-                  ))}
-                </ul>
               </div>
             </div>
           </div>

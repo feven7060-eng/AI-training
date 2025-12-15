@@ -14,7 +14,7 @@ const phishingTypes = [
     gradient: "from-red-600 to-orange-500",
     description: "Highly personalized attacks on specific individuals or roles",
     details: "Uses personal information to create convincing emails targeting specific employees",
-    stats: "65% of targeted attacks"
+    stats: "65% are targeted attacks"
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const phishingTypes = [
     gradient: "from-blue-600 to-orange-500",
     description: "Generic attacks sent to thousands of recipients simultaneously",
     details: "Spam emails with malicious links sent to broad audiences",
-    stats: "91% of all attacks"
+    stats: "35% of phishing attacks"
   },
   {
     id: 3,
@@ -54,7 +54,7 @@ const phishingTypes = [
     gradient: "from-green-700 to-purple-900",
     description: "Phishing attacks conducted through text messages",
     details: "Text messages with malicious links or urgent requests",
-    stats: "98% open rate for SMS"
+    stats: "23% increase since 2020"
   }
 ];
 
