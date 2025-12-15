@@ -33,12 +33,13 @@ import Slide20 from './slides/Slide20';
 import Slide21 from './slides/Slide21';
 import Slide22 from './slides/Slide22';
 import Slide23 from './slides/Slide23';
+import Slide23_2 from './slides/Slide23.2';
 import Slide24 from './slides/Slide24';
 // import Slide25 from './slides/Slide25';
 // import Slide26 from './slides/Slide26';
 // import Slide27 from './slides/Slide27';
 
-const TOTAL_SLIDES = 26;
+const TOTAL_SLIDES = 27;
 
 export default function PresentationPage() {
   const [currentSlide, setCurrentSlide] = useState(1);
@@ -213,8 +214,11 @@ export default function PresentationPage() {
         {/* Slide 23 */}
         <Slide23 isActive={currentSlide === 23 + 2} />
         
+        {/* Slide 23 */}
+        <Slide23_2 isActive={currentSlide === 23 + 3} />
+
         {/* Slide 24 */}
-        <Slide24 isActive={currentSlide === 24 + 2} />
+        <Slide24 isActive={currentSlide === 24 + 3} />
         
         {/* Slide 25 */}
         {/* <Slide25 isActive={currentSlide === 25} /> */}
