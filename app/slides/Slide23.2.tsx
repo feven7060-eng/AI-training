@@ -1,6 +1,5 @@
 // app/presentation/slides/Slide6.tsx
 'use client';
-import { GetEmail, GetPhonoe } from '../info/COUNT';
 import SlideHeader from '../components/SlideHeader';
 import { useState, useEffect } from 'react';
 
@@ -18,8 +17,8 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
 
   const contactInfo = {
     division: "ETTE IT Division",
-    email: GetEmail(),
-    phone: GetPhonoe(),
+    email: "cyber@ette.com.et",
+    phone: "+2519.............",
     hours: "24/7 Emergency Hotline",
     website: "www.security.gov/incident-reporting",
     alternativeEmail: "digital.forensics@security.gov"
