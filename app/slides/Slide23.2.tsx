@@ -17,9 +17,9 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
   }, [isActive]);
 
   const contactInfo = {
-    division: "Cybersecurity & Digital Forensics Division",
-    email: "incident.response@security.gov",
-    phone: "1-800-555-EMERGENCY (3637)",
+    division: "Ministry of Tourism IT Division",
+    email: "it@gmail.com",
+    phone: "+2519-123-123-12",
     hours: "24/7 Emergency Hotline",
     website: "www.security.gov/incident-reporting",
     alternativeEmail: "digital.forensics@security.gov"
@@ -52,7 +52,7 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
             </p>
 
             {/* Contact Information Container */}
-            <div className="bg-gradient-to-br from-red-50 to-blue-50 rounded-3xl overflow-hidden shadow-2xl max-w-4xl mx-auto w-full p-8 md:p-12 border-4 border-red-200">
+            <div className="bg-linear-to-br from-red-50 to-blue-50 rounded-3xl overflow-hidden shadow-2xl max-w-4xl mx-auto w-full p-8 md:p-12 border-4 border-red-200">
               
               {/* Division Name - Most Prominent */}
               <div className="mb-12">
@@ -126,59 +126,6 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
                   </p>
                 </div>
               </div>
-
-              {/* Additional Information */}
-              <div className={`bg-gradient-to-r from-red-100 to-blue-100 p-6 rounded-2xl border border-red-200 transition-all duration-700 delay-300 ${
-                isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
-              }`}>
-                <h4 className="text-xl font-bold text-gray-800 mb-4">
-                  <i className="fas fa-info-circle mr-2 text-red-600"></i>
-                  Important Information
-                </h4>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  <div className="text-center">
-                    <div className="text-3xl font-bold text-red-600 mb-2">↗️</div>
-                    <p className="font-semibold">Website</p>
-                    <p className="text-gray-600 break-all">{contactInfo.website}</p>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-3xl font-bold text-blue-600 mb-2">📧</div>
-                    <p className="font-semibold">Alternative Email</p>
-                    <p className="text-gray-600 break-all">{contactInfo.alternativeEmail}</p>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-3xl font-bold text-green-600 mb-2">🚨</div>
-                    <p className="font-semibold">Urgent Cases</p>
-                    <p className="text-gray-600">Include "URGENT" in subject line</p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Quick Action Buttons */}
-              <div className="mt-12 flex flex-col sm:flex-row gap-4 justify-center">
-                <button 
-                  onClick={handleCopyEmail}
-                  className="px-8 py-4 bg-red-600 text-white rounded-full font-semibold text-lg hover:bg-red-700 transition-colors flex items-center justify-center"
-                >
-                  <i className="fas fa-copy mr-3"></i>
-                  Copy Email Address
-                </button>
-                <a 
-                  href={`tel:${contactInfo.phone.replace(/\D+/g, '')}`}
-                  className="px-8 py-4 bg-blue-600 text-white rounded-full font-semibold text-lg hover:bg-blue-700 transition-colors flex items-center justify-center"
-                >
-                  <i className="fas fa-phone-alt mr-3"></i>
-                  Call Now
-                </a>
-              </div>
-            </div>
-
-            {/* Footer Note */}
-            <div className="mt-8 text-gray-600 max-w-2xl mx-auto">
-              <p className="text-sm">
-                <i className="fas fa-exclamation-triangle text-yellow-500 mr-2"></i>
-                For immediate threats to national security or public safety, contact local law enforcement first, then report to this division.
-              </p>
             </div>
           </div>
         </div>

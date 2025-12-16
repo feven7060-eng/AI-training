@@ -316,43 +316,6 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
                 </div>
               </div>
             </motion.div>
-
-            {/* Background animated elements */}
-            <motion.div 
-              className="absolute inset-0 pointer-events-none z-0"
-              initial={{ opacity: 0 }}
-              animate={isActive ? { opacity: 0.05 } : {}}
-              transition={{ duration: 2 }}
-            >
-              {/* Animated chart lines */}
-              <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-                {/* Red chart line */}
-                <motion.path 
-                  d="M 100 300 Q 250 100, 400 200 Q 550 300, 700 250 Q 850 200, 1000 300"
-                  fill="none" 
-                  stroke="#d32f2f"
-                  strokeWidth="4"
-                  strokeDasharray="1000"
-                  strokeDashoffset="1000"
-                  initial={{ pathLength: 0 }}
-                  animate={isActive ? { pathLength: 1, strokeDashoffset: 0 } : {}}
-                  transition={{ duration: 3, delay: 0.5, ease: "easeInOut" }}
-                />
-                
-                {/* Blue chart line */}
-                <motion.path 
-                  d="M 100 400 Q 250 350, 400 450 Q 550 380, 700 420 Q 850 350, 1000 400"
-                  fill="none" 
-                  stroke="#0056b3"
-                  strokeWidth="4"
-                  strokeDasharray="1000"
-                  strokeDashoffset="1000"
-                  initial={{ pathLength: 0 }}
-                  animate={isActive ? { pathLength: 1, strokeDashoffset: 0 } : {}}
-                  transition={{ duration: 3, delay: 1, ease: "easeInOut" }}
-                />
-              </svg>
-            </motion.div>
           </div>
         </div>
       </div>
