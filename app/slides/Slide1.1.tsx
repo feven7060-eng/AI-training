@@ -11,8 +11,8 @@ export default function Slide1_1({ isActive }: { isActive: boolean }) {
 
         {/* Main Content */}
         <div className="flex-1 flex flex-col items-center justify-center px-8 py-12">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-blue-700 mb-4 text-center">
-            https://eaii-coss.aii.et
+          <h1 className="text-9xl md:text-9xl lg:text-9xl font-bold text-blue-700 mb-4 text-center">
+            https://eaii-coss.vercel.app
           </h1>
         </div>
       </div>
