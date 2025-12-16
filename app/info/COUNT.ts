@@ -1,4 +1,4 @@
-let COUNT: number = 42;
+let COUNT: number = 0;
 
 export function IncrementCount(): number {
     COUNT += 1;
@@ -14,3 +14,24 @@ export function ResetCount(): number {
     return COUNT;
 }
 
+
+let PHONE: string = "+2519............."
+let EMAIL: string = "cyber@ette.com.et"
+
+
+export function SetPhonoe(phone: string) {
+    PHONE = phone
+}
+
+export function SetEmail(phone: string) {
+    EMAIL = phone
+}
+
+
+export function GetPhonoe(): string {
+    return PHONE
+}
+
+export function GetEmail(): string {
+    return EMAIL
+}
