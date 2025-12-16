@@ -183,6 +183,7 @@ export default function Slide27({ isActive }: { isActive: boolean }) {
                   <motion.a
                     key={link.name}
                     href={link.href}
+                    target="_blank"
                     initial={{ opacity: 0, scale: 0, rotate: -180 }}
                     animate={showSocial ? { 
                       opacity: 1, 
