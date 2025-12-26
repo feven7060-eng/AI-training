@@ -16,9 +16,9 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
   }, [isActive]);
 
   const contactInfo = {
-    division: "ETTE IT Division",
-    email: "cyber@ette.com.et",
-    phone: "+2519.............",
+    division: "AACMO IT Division",
+    email: "info_security@aacmo.gov.et",
+    phone: "+251..............",
     hours: "24/7 Emergency Hotline",
     website: "www.security.gov/incident-reporting",
     alternativeEmail: "digital.forensics@security.gov"
