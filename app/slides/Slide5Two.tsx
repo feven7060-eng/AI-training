@@ -87,8 +87,8 @@ const trainingComparison = [
   }
 ];
 
-export default function Slide5({ isActive }: { isActive: boolean }) {
-  const [selectedStat, setSelectedStat] = useState<number | null>(1);
+export default function Slide5Two({ isActive }: { isActive: boolean }) {
+  const [selectedStat, setSelectedStat] = useState<number | null>(2);
 
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
@@ -124,7 +124,7 @@ export default function Slide5({ isActive }: { isActive: boolean }) {
               {phishingStats.map((stat) => (
                 <motion.button
                   key={stat.id}
-                  onClick={() => setSelectedStat(stat.id)}
+                  onClick={() => setSelectedStat(2)}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center transition-all duration-300 ${

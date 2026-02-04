@@ -84,7 +84,7 @@ const attackComparison = [
 ];
 
 export default function Slide9({ isActive }: { isActive: boolean }) {
-  const [selectedStat, setSelectedStat] = useState<number | null>(1);
+  const [selectedStat, setSelectedStat] = useState<number | null>(2);
 
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
@@ -130,7 +130,7 @@ export default function Slide9({ isActive }: { isActive: boolean }) {
               {usbStats.map((stat) => (
                 <motion.button
                   key={stat.id}
-                  onClick={() => setSelectedStat(stat.id)}
+                  onClick={() => setSelectedStat(2)}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center transition-all duration-300 ${

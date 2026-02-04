@@ -95,8 +95,8 @@ const tailgatingStats = [
   }
 ];
 
-export default function Slide10({ isActive }: { isActive: boolean }) {
-  const [selectedScenario, setSelectedScenario] = useState<number | null>(1);
+export default function Slide10Three({ isActive }: { isActive: boolean }) {
+  const [selectedScenario, setSelectedScenario] = useState<number | null>(3);
 
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
@@ -143,7 +143,7 @@ export default function Slide10({ isActive }: { isActive: boolean }) {
               {tailgatingScenarios.map((scenario) => (
                 <motion.button
                   key={scenario.id}
-                  onClick={() => setSelectedScenario(scenario.id)}
+                  onClick={() => setSelectedScenario(3)}
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.3, delay: scenario.id * 0.05 }}

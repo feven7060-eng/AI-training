@@ -64,7 +64,7 @@ const threatCategories = [
 ];
 
 export default function Slide3({ isActive }: { isActive: boolean }) {
-  const [selectedThreat, setSelectedThreat] = useState<number | null>(null);
+  const [selectedThreat, setSelectedThreat] = useState<number | null>(2);
 
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
@@ -101,7 +101,7 @@ export default function Slide3({ isActive }: { isActive: boolean }) {
                 {threatCategories.map((threat, index) => (
                   <motion.button
                     key={threat.id}
-                    onClick={() => setSelectedThreat(threat.id)}
+                    onClick={() => setSelectedThreat(2)}
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.3, delay: index * 0.05 }}

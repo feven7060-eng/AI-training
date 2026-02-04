@@ -103,7 +103,7 @@ const passwordEssentials = [
   }
 ];
 
-export default function Slide12_2({ isActive }: { isActive: boolean }) {
+export default function Slide12_2One({ isActive }: { isActive: boolean }) {
   const [selectedEssential, setSelectedEssential] = useState<number>(1);
 
   return (
@@ -147,7 +147,7 @@ export default function Slide12_2({ isActive }: { isActive: boolean }) {
               {passwordEssentials.map((essential) => (
                 <motion.button
                   key={essential.id}
-                  onClick={() => setSelectedEssential(essential.id)}
+                  onClick={() => setSelectedEssential(1)}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center transition-all duration-300 ${

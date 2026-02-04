@@ -23,7 +23,7 @@ const objectives = [
     ],
     stats: "91% of cyber attacks start with social engineering"
   },
-    {
+  {
     id: 2,
     number: "2",
     title: "Password Security",
@@ -76,8 +76,8 @@ const objectives = [
   }
 ];
 
-export default function Slide2({ isActive }: { isActive: boolean }) {
-  const [selectedObjective, setSelectedObjective] = useState<number | null>(1);
+export default function Slide2Three({ isActive }: { isActive: boolean }) {
+  const [selectedObjective, setSelectedObjective] = useState<number | null>(3);
 
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
@@ -113,7 +113,7 @@ export default function Slide2({ isActive }: { isActive: boolean }) {
               {objectives.map((objective) => (
                 <motion.button
                   key={objective.id}
-                  onClick={() => setSelectedObjective(objective.id)}
+                  onClick={() => setSelectedObjective(3)}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center transition-all duration-300 ${

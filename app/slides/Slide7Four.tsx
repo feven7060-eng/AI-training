@@ -58,8 +58,8 @@ const phishingTypes = [
   }
 ];
 
-export default function Slide7({ isActive }: { isActive: boolean }) {
-  const [selectedType, setSelectedType] = useState(0);
+export default function Slide7Four({ isActive }: { isActive: boolean }) {
+  const [selectedType, setSelectedType] = useState(3);
 
   return (
     <div className={`absolute inset-0 transition-all duration-500 ${
@@ -91,7 +91,7 @@ export default function Slide7({ isActive }: { isActive: boolean }) {
               {phishingTypes.map((type, index) => (
                 <motion.button
                   key={type.id}
-                  onClick={() => setSelectedType(index)}
+                  onClick={() => setSelectedType(3)}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center p-4 rounded-xl transition-all duration-300 ${
