@@ -16,8 +16,8 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
   }, [isActive]);
 
   const contactInfo = {
-    division: "AACMO IT Division",
-    email: "info_security@aacmo.gov.et",
+    division: "EAII Cyber Security Division",
+    email: "security@aii.et",
     phone: "+251..............",
     hours: "24/7 Emergency Hotline",
     website: "www.security.gov/incident-reporting",
