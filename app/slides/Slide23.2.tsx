@@ -47,7 +47,7 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
               Incident Reporting Contacts
             </h2>
             <p className="text-lg md:text-xl lg:text-2xl text-gray-700 mb-12">
-              Immediate response for Deepfake-related incidents
+              Immediate response for Security incidents
             </p>
 
             {/* Contact Information Container */}

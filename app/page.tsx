@@ -63,8 +63,21 @@ import Slide22 from './slides/Slide22';
 import Slide23 from './slides/Slide23';
 import Slide23_2 from './slides/Slide23.2';
 import Slide24 from './slides/Slide24';
+import Slide17Two from './slides/Slide17Two';
+import Slide17Three from './slides/Slide17Three';
+import Slide17Four from './slides/Slide17Four';
+import Slide18Two from './slides/Slide18Two';
+import Slide18Three from './slides/Slide18Three';
+import Slide18Four from './slides/Slide18Four';
+import Slide18Five from './slides/Slide18Five';
+import Slide18Six from './slides/Slide18Six';
+import Slide18Seven from './slides/Slide18Seven';
+import Slide18Eight from './slides/Slide18Eight';
+import Slide18Nine from './slides/Slide18Nine';
+import Slide18Ten from './slides/Slide18Ten';
+import Slide18Eleven from './slides/Slide18Eleven';
 
-const TOTAL_SLIDES = 57;
+const TOTAL_SLIDES = 68;
 
 export default function PresentationPage() {
   const [currentSlide, setCurrentSlide] = useState(1);
@@ -129,7 +142,7 @@ export default function PresentationPage() {
   };
 
   return (
-    <div 
+    <div
       className="relative w-full min-h-screen bg-white overflow-hidden"
       onTouchStart={handleTouchStart}
       onTouchMove={handleTouchMove}
@@ -139,9 +152,8 @@ export default function PresentationPage() {
       {/* Navigation Buttons */}
       <button
         onClick={handlePrev}
-        className={`fixed left-4 md:left-8 top-1/2 -translate-y-1/2 z-50 p-3 md:p-4 rounded-full bg-white/90 backdrop-blur-sm border border-gray-300 text-gray-600 hover:text-blue-600 hover:border-blue-400 hover:shadow-lg transition-all duration-300 ${
-          currentSlide <= 1 ? 'opacity-0 invisible' : 'opacity-100 invisible'
-        }`}
+        className={`fixed left-4 md:left-8 top-1/2 -translate-y-1/2 z-50 p-3 md:p-4 rounded-full bg-white/90 backdrop-blur-sm border border-gray-300 text-gray-600 hover:text-blue-600 hover:border-blue-400 hover:shadow-lg transition-all duration-300 ${currentSlide <= 1 ? 'opacity-0 invisible' : 'opacity-100 invisible'
+          }`}
         aria-label="Previous slide"
       >
         <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
@@ -149,9 +161,8 @@ export default function PresentationPage() {
 
       <button
         onClick={handleNext}
-        className={`fixed right-4 md:right-8 top-1/2 -translate-y-1/2 z-50 p-3 md:p-4 rounded-full bg-white/90 backdrop-blur-sm border border-gray-300 text-gray-600 hover:text-blue-600 hover:border-blue-400 hover:shadow-lg transition-all duration-300 ${
-          currentSlide >= TOTAL_SLIDES ? 'opacity-0 invisible' : 'opacity-100 invisible'
-        }`}
+        className={`fixed right-4 md:right-8 top-1/2 -translate-y-1/2 z-50 p-3 md:p-4 rounded-full bg-white/90 backdrop-blur-sm border border-gray-300 text-gray-600 hover:text-blue-600 hover:border-blue-400 hover:shadow-lg transition-all duration-300 ${currentSlide >= TOTAL_SLIDES ? 'opacity-0 invisible' : 'opacity-100 invisible'
+          }`}
         aria-label="Next slide"
       >
         <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />
@@ -167,7 +178,7 @@ export default function PresentationPage() {
         {/* Slide 1 */}
         <Slide1 isActive={currentSlide === 1} />
         <Slide1_1 isActive={currentSlide === 2} />
-        
+
         {/* Slide 2 */}
         <Slide2One isActive={currentSlide === 3} />
         <Slide2Two isActive={currentSlide === 4} />
@@ -179,40 +190,40 @@ export default function PresentationPage() {
         <Slide2_2One isActive={currentSlide === 8} />
         <Slide2_2Two isActive={currentSlide === 9} />
         <Slide2_2Three isActive={currentSlide === 10} />
-        
+
         {/* Slide 3 */}
         <Slide3One isActive={currentSlide === 3 + 8} />
         <Slide3Two isActive={currentSlide === 3 + 9} />
         <Slide3Three isActive={currentSlide === 3 + 10} />
         <Slide3Four isActive={currentSlide === 3 + 11} />
         <Slide3Five isActive={currentSlide === 3 + 12} />
-        
+
         {/* Slide 4 */}
         <Slide4 isActive={currentSlide === 7 + 9} />
-        
+
         {/* Slide 5 */}
         <Slide5One isActive={currentSlide === 7 + 10} />
         <Slide5Two isActive={currentSlide === 8 + 10} />
         <Slide5Three isActive={currentSlide === 9 + 10} />
-        
+
         {/* Slide 6 */}
         <Slide6 isActive={currentSlide === 9 + 11} />
-        
+
         {/* Slide 7 */}
         <Slide7One isActive={currentSlide === 9 + 12} />
         <Slide7Two isActive={currentSlide === 9 + 13} />
         <Slide7Three isActive={currentSlide === 9 + 14} />
         <Slide7Four isActive={currentSlide === 9 + 15} />
         <Slide7Five isActive={currentSlide === 9 + 16} />
-        
+
         {/* Slide 8 */}
         <Slide8 isActive={currentSlide === 13 + 13} />
-        
+
         {/* Slide 9 */}
         <Slide9One isActive={currentSlide === 13 + 14} />
         <Slide9Two isActive={currentSlide === 13 + 15} />
         <Slide9Three isActive={currentSlide === 13 + 16} />
-        
+
         {/* Slide 10 */}
         <Slide10One isActive={currentSlide === 15 + 15} />
         <Slide10Two isActive={currentSlide === 15 + 16} />
@@ -220,10 +231,10 @@ export default function PresentationPage() {
         <Slide10Four isActive={currentSlide === 15 + 18} />
         <Slide10Five isActive={currentSlide === 15 + 19} />
         <Slide10Six isActive={currentSlide === 15 + 20} />
-        
+
         {/* Slide 11 */}
         <Slide11 isActive={currentSlide === 20 + 16} />
-        
+
         {/* Slide 12 */}
         <Slide12 isActive={currentSlide === 20 + 17} />
 
@@ -233,46 +244,61 @@ export default function PresentationPage() {
         <Slide12_2Three isActive={currentSlide === 20 + 20} />
         <Slide12_2Four isActive={currentSlide === 20 + 21} />
         <Slide12_2Five isActive={currentSlide === 20 + 22} />
-        
+
         {/* Slide 13 */}
         <Slide13 isActive={currentSlide === 24 + 19} />
-        
+
         {/* Slide 14 */}
         <Slide14 isActive={currentSlide === 24 + 20} />
-        
+
         {/* Slide 15 */}
         <Slide15 isActive={currentSlide === 24 + 21} />
-        
+
         {/* Slide 16 */}
         <Slide16 isActive={currentSlide === 24 + 22} />
-        
+
         {/* Slide 17 */}
         <Slide17 isActive={currentSlide === 24 + 23} />
-        
+
         {/* Slide 18 */}
         <Slide18 isActive={currentSlide === 24 + 24} />
-        <Slide17 isActive={currentSlide === 24 + 25} />
+        <Slide17Three isActive={currentSlide === 24 + 25} />
+
+        <Slide18Two isActive={currentSlide == 24 + 26} />
+        <Slide18Three isActive={currentSlide == 24 + 27} />
+        <Slide18Four isActive={currentSlide == 24 + 28} />
+        <Slide18Five isActive={currentSlide == 24 + 29} />
+        <Slide18Six isActive={currentSlide == 24 + 30} />
+        <Slide18Seven isActive={currentSlide == 24 + 31} />
+        <Slide17Two isActive={currentSlide === 26 + 30} />
+
+        <Slide18Eight isActive={currentSlide === 26 + 31} />
+        <Slide18Nine isActive={currentSlide === 26 + 32} />
+        <Slide18Ten isActive={currentSlide === 26 + 33} />
+        <Slide18Eleven isActive={currentSlide === 26 + 34} />
+
+        <Slide17Four isActive={currentSlide === 27 + 34} />
 
         {/* Slide 19 */}
-        <Slide19 isActive={currentSlide === 26 + 25} />
-        
+        <Slide19 isActive={currentSlide === 37 + 25} />
+
         {/* Slide 20 */}
-        <Slide20 isActive={currentSlide === 26 + 26} />
-        
+        <Slide20 isActive={currentSlide === 37 + 26} />
+
         {/* Slide 21 */}
-        <Slide21 isActive={currentSlide === 26 + 27} />
-        
+        <Slide21 isActive={currentSlide === 37 + 27} />
+
         {/* Slide 22 */}
-        <Slide22 isActive={currentSlide === 26 + 28} />
-        
+        <Slide22 isActive={currentSlide === 37 + 28} />
+
         {/* Slide 23 */}
-        <Slide23 isActive={currentSlide === 26 + 29} />
-        
+        <Slide23 isActive={currentSlide === 37 + 29} />
+
         {/* Slide 23 */}
-        <Slide23_2 isActive={currentSlide === 26 + 30} />
+        <Slide23_2 isActive={currentSlide === 37 + 30} />
 
         {/* Slide 24 */}
-        <Slide24 isActive={currentSlide === 26 + 31} />
+        <Slide24 isActive={currentSlide === 37 + 31} />
       </div>
     </div>
   );
