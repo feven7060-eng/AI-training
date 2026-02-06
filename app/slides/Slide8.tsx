@@ -45,7 +45,7 @@ export default function Slide8({ isActive }: { isActive: boolean }) {
               className="relative mb-8 md:mb-12"
             >
               <a 
-                href="https://phishingquiz.withgoogle.com/" 
+                href="https://phishing-exam-eaii-coss.vercel.app/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="block"
