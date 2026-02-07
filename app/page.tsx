@@ -66,6 +66,26 @@ import Slide22 from './slides/Slide22';
 import Slide23 from './slides/Slide23';
 import Slide23_2 from './slides/Slide23.2';
 import Slide24 from './slides/Slide24';
+import Slide25 from './slides/Slide25';
+import Slide26 from './slides/Slide26';
+import Slide27 from './slides/Slide27';
+import Slide28 from './slides/Slide28';
+import Slide29 from './slides/Slide29';
+import Slide30 from './slides/Slide30';
+import Slide31 from './slides/Slide31';
+import Slide32 from './slides/Slide32';
+import Slide33 from './slides/Slide33';
+import Slide34 from './slides/Slide34';
+import Slide35 from './slides/Slide35';
+import Slide36 from './slides/Slide36';
+import Slide37 from './slides/Slide37';
+import Slide38 from './slides/Slide38';
+import Slide39 from './slides/Slide39';
+import Slide40 from './slides/Slide40';
+import Slide41 from './slides/Slide41';
+import Slide42 from './slides/Slide42';
+import Slide43 from './slides/Slide43';
+import Slide44 from './slides/Slide44';
 import Slide17Two from './slides/Slide17Two';
 import Slide17Three from './slides/Slide17Three';
 import Slide17Four from './slides/Slide17Four';
@@ -81,7 +101,7 @@ import Slide18Ten from './slides/Slide18Ten';
 import Slide18Eleven from './slides/Slide18Eleven';
 import Slide20One from './slides/Slide22One';
 
-const TOTAL_SLIDES = 72;
+const TOTAL_SLIDES = 92;
 
 export default function PresentationPage() {
   const [currentSlide, setCurrentSlide] = useState(1);
@@ -309,6 +329,28 @@ export default function PresentationPage() {
 
         {/* Slide 24 */}
         <Slide24 isActive={currentSlide === 38 + 34} />
+
+        {/* Security Scenarios */}
+        <Slide25 isActive={currentSlide === 73} />
+        <Slide26 isActive={currentSlide === 74} />
+        <Slide27 isActive={currentSlide === 75} />
+        <Slide28 isActive={currentSlide === 76} />
+        <Slide29 isActive={currentSlide === 77} />
+        <Slide30 isActive={currentSlide === 78} />
+        <Slide31 isActive={currentSlide === 79} />
+        <Slide32 isActive={currentSlide === 80} />
+        <Slide33 isActive={currentSlide === 81} />
+        <Slide34 isActive={currentSlide === 82} />
+        <Slide35 isActive={currentSlide === 83} />
+        <Slide36 isActive={currentSlide === 84} />
+        <Slide37 isActive={currentSlide === 85} />
+        <Slide38 isActive={currentSlide === 86} />
+        <Slide39 isActive={currentSlide === 87} />
+        <Slide40 isActive={currentSlide === 88} />
+        <Slide41 isActive={currentSlide === 89} />
+        <Slide42 isActive={currentSlide === 90} />
+        <Slide43 isActive={currentSlide === 91} />
+        <Slide44 isActive={currentSlide === 92} />
       </div>
     </div>
   );
