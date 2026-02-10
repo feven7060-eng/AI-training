@@ -10,11 +10,18 @@ import dynamic from 'next/dynamic';
 // Import individual slides
 import Slide1 from './slides/Slide1';
 import Slide1_1 from './slides/Slide1.1';
+import SlideCIA1 from './slides/SlideCIA1';
+import SlideCIA2 from './slides/SlideCIA2';
+import SlideCIA3 from './slides/SlideCIA3';
+import SlideCIA4 from './slides/SlideCIA4';
+import SlideCIA5 from './slides/SlideCIA5';
 import Slide2One from './slides/Slide2One';
 import Slide2Two from './slides/Slide2Two';
 import Slide2Three from './slides/Slide2Three';
 import Slide2Four from './slides/Slide2Four';
 import Slide2_2 from './slides/Slide2.2';
+import Slide2_2A from './slides/Slide2.2A';
+import Slide2_2B from './slides/Slide2.2B';
 import Slide2_2One from './slides/Slide2.2One';
 import Slide2_2Two from './slides/Slide2.2Two';
 import Slide2_2Three from './slides/Slide2.2Three';
@@ -129,7 +136,7 @@ import Slide18Ten from './slides/Slide18Ten';
 import Slide18Eleven from './slides/Slide18Eleven';
 import Slide20One from './slides/Slide22One';
 
-const TOTAL_SLIDES = 120;
+const TOTAL_SLIDES = 127;
 
 export default function PresentationPage() {
   const [currentSlide, setCurrentSlide] = useState(1);
@@ -227,191 +234,201 @@ export default function PresentationPage() {
 
       {/* Slides Container */}
       <div className="w-full h-screen overflow-hidden relative">
-        {/* Slide 1 */}
+        {/* Title and Objectives (Slides 1-6) */}
         <Slide1 isActive={currentSlide === 1} />
         <Slide1_1 isActive={currentSlide === 2} />
-
-        {/* Slide 2 */}
         <Slide2One isActive={currentSlide === 3} />
         <Slide2Two isActive={currentSlide === 4} />
         <Slide2Three isActive={currentSlide === 5} />
         <Slide2Four isActive={currentSlide === 6} />
 
-        {/* Slide 2.2 */}
-        <Slide2_2 isActive={currentSlide === 7} />
-        <Slide2_2One isActive={currentSlide === 8} />
-        <Slide2_2Two isActive={currentSlide === 9} />
-        <Slide2_2Three isActive={currentSlide === 10} />
+        {/* CIA Triad Slides (Slides 7-11) */}
+        <SlideCIA1 isActive={currentSlide === 7} />
+        <SlideCIA2 isActive={currentSlide === 8} />
+        <SlideCIA3 isActive={currentSlide === 9} />
+        <SlideCIA4 isActive={currentSlide === 10} />
+        <SlideCIA5 isActive={currentSlide === 11} />
 
+        {/* System Components (Slides 12-15) */}
+        <Slide2_2 isActive={currentSlide === 12} />
+        <Slide2_2One isActive={currentSlide === 13} />
+        <Slide2_2Two isActive={currentSlide === 14} />
+        <Slide2_2Three isActive={currentSlide === 15} />
+
+        {/* Hackers and Attack Categories (Slides 16-17) */}
+        <Slide2_2A isActive={currentSlide === 16} />
+        <Slide2_2B isActive={currentSlide === 17} />
+
+        {/* Original Content (Shifted by 7) */}
         {/* Slide 3 */}
-        <Slide3One isActive={currentSlide === 3 + 8} />
-        <Slide3Two isActive={currentSlide === 3 + 9} />
-        <Slide3Three isActive={currentSlide === 3 + 10} />
-        <Slide3Four isActive={currentSlide === 3 + 11} />
-        <Slide3Five isActive={currentSlide === 3 + 12} />
+        <Slide3One isActive={currentSlide === 7 + 3 + 8} />
+        <Slide3Two isActive={currentSlide === 7 + 3 + 9} />
+        <Slide3Three isActive={currentSlide === 7 + 3 + 10} />
+        <Slide3Four isActive={currentSlide === 7 + 3 + 11} />
+        <Slide3Five isActive={currentSlide === 7 + 3 + 12} />
 
         {/* Slide 4 */}
-        <Slide4 isActive={currentSlide === 7 + 9} />
+        <Slide4 isActive={currentSlide === 7 + 7 + 9} />
 
         {/* Slide 5 */}
-        <Slide5One isActive={currentSlide === 7 + 10} />
-        <Slide5Two isActive={currentSlide === 8 + 10} />
-        <Slide5Three isActive={currentSlide === 9 + 10} />
+        <Slide5One isActive={currentSlide === 7 + 7 + 10} />
+        <Slide5Two isActive={currentSlide === 7 + 8 + 10} />
+        <Slide5Three isActive={currentSlide === 7 + 9 + 10} />
 
         {/* Slide 6 */}
-        <Slide6 isActive={currentSlide === 9 + 11} />
+        <Slide6 isActive={currentSlide === 7 + 9 + 11} />
 
         {/* Slide 7 */}
-        <Slide7One isActive={currentSlide === 9 + 12} />
-        <Slide7Two isActive={currentSlide === 9 + 13} />
-        <Slide7Three isActive={currentSlide === 9 + 14} />
-        <Slide7Four isActive={currentSlide === 9 + 15} />
-        <Slide7Five isActive={currentSlide === 9 + 16} />
+        <Slide7One isActive={currentSlide === 7 + 9 + 12} />
+        <Slide7Two isActive={currentSlide === 7 + 9 + 13} />
+        <Slide7Three isActive={currentSlide === 7 + 9 + 14} />
+        <Slide7Four isActive={currentSlide === 7 + 9 + 15} />
+        <Slide7Five isActive={currentSlide === 7 + 9 + 16} />
 
         {/* Slide 8 */}
-        <Slide8 isActive={currentSlide === 13 + 13} />
+        <Slide8 isActive={currentSlide === 7 + 13 + 13} />
 
         {/* Slide 9 */}
-        <Slide9One isActive={currentSlide === 13 + 14} />
-        <Slide9Two isActive={currentSlide === 13 + 15} />
-        <Slide9Three isActive={currentSlide === 13 + 16} />
+        <Slide9One isActive={currentSlide === 7 + 13 + 14} />
+        <Slide9Two isActive={currentSlide === 7 + 13 + 15} />
+        <Slide9Three isActive={currentSlide === 7 + 13 + 16} />
 
         {/* Slide 10 */}
-        <Slide10One isActive={currentSlide === 15 + 15} />
-        <Slide10Two isActive={currentSlide === 15 + 16} />
-        <Slide10Three isActive={currentSlide === 15 + 17} />
-        <Slide10Four isActive={currentSlide === 15 + 18} />
-        <Slide10Five isActive={currentSlide === 15 + 19} />
-        <Slide10Six isActive={currentSlide === 15 + 20} />
+        <Slide10One isActive={currentSlide === 7 + 15 + 15} />
+        <Slide10Two isActive={currentSlide === 7 + 15 + 16} />
+        <Slide10Three isActive={currentSlide === 7 + 15 + 17} />
+        <Slide10Four isActive={currentSlide === 7 + 15 + 18} />
+        <Slide10Five isActive={currentSlide === 7 + 15 + 19} />
+        <Slide10Six isActive={currentSlide === 7 + 15 + 20} />
 
         {/* Slide 11 */}
-        <Slide11 isActive={currentSlide === 20 + 16} />
+        <Slide11 isActive={currentSlide === 7 + 20 + 16} />
 
         {/* Slide 12 */}
-        <Slide12 isActive={currentSlide === 20 + 17} />
+        <Slide12 isActive={currentSlide === 7 + 20 + 17} />
 
         {/* Slide 12.2 */}
-        <Slide12_2One isActive={currentSlide === 20 + 18} />
-        <Slide12_2Two isActive={currentSlide === 20 + 19} />
-        <Slide12_2Three isActive={currentSlide === 20 + 20} />
-        <Slide12_2Four isActive={currentSlide === 20 + 21} />
-        <Slide12_2Five isActive={currentSlide === 20 + 22} />
+        <Slide12_2One isActive={currentSlide === 7 + 20 + 18} />
+        <Slide12_2Two isActive={currentSlide === 7 + 20 + 19} />
+        <Slide12_2Three isActive={currentSlide === 7 + 20 + 20} />
+        <Slide12_2Four isActive={currentSlide === 7 + 20 + 21} />
+        <Slide12_2Five isActive={currentSlide === 7 + 20 + 22} />
 
         {/* Slide 13 */}
-        <Slide13 isActive={currentSlide === 24 + 19} />
+        <Slide13 isActive={currentSlide === 7 + 24 + 19} />
 
         {/* Slide 14 */}
-        <Slide14 isActive={currentSlide === 24 + 20} />
+        <Slide14 isActive={currentSlide === 7 + 24 + 20} />
 
         {/* Slide 15 */}
-        <Slide15 isActive={currentSlide === 24 + 21} />
+        <Slide15 isActive={currentSlide === 7 + 24 + 21} />
 
         {/* New Security Slides */}
-        <Slide15_1 isActive={currentSlide === 24 + 22} />
-        <Slide15_2 isActive={currentSlide === 24 + 23} />
-        <Slide15_3 isActive={currentSlide === 24 + 24} />
+        <Slide15_1 isActive={currentSlide === 7 + 24 + 22} />
+        <Slide15_2 isActive={currentSlide === 7 + 24 + 23} />
+        <Slide15_3 isActive={currentSlide === 7 + 24 + 24} />
 
         {/* Slide 16 */}
-        <Slide16 isActive={currentSlide === 24 + 25} />
+        <Slide16 isActive={currentSlide === 7 + 24 + 25} />
 
         {/* Slide 17 */}
-        <Slide17 isActive={currentSlide === 24 + 26} />
+        <Slide17 isActive={currentSlide === 7 + 24 + 26} />
 
         {/* Slide 18 */}
-        <Slide18 isActive={currentSlide === 24 + 27} />
-        <Slide17Three isActive={currentSlide === 24 + 28} />
+        <Slide18 isActive={currentSlide === 7 + 24 + 27} />
+        <Slide17Three isActive={currentSlide === 7 + 24 + 28} />
 
-        <Slide18Two isActive={currentSlide == 24 + 29} />
-        <Slide18Three isActive={currentSlide == 24 + 30} />
-        <Slide18Four isActive={currentSlide == 24 + 31} />
-        <Slide18Five isActive={currentSlide == 24 + 32} />
-        <Slide18Six isActive={currentSlide == 24 + 33} />
-        <Slide18Seven isActive={currentSlide == 24 + 34} />
-        <Slide17Two isActive={currentSlide === 26 + 33} />
+        <Slide18Two isActive={currentSlide == 7 + 24 + 29} />
+        <Slide18Three isActive={currentSlide == 7 + 24 + 30} />
+        <Slide18Four isActive={currentSlide == 7 + 24 + 31} />
+        <Slide18Five isActive={currentSlide == 7 + 24 + 32} />
+        <Slide18Six isActive={currentSlide == 7 + 24 + 33} />
+        <Slide18Seven isActive={currentSlide == 7 + 24 + 34} />
+        <Slide17Two isActive={currentSlide === 7 + 26 + 33} />
 
-        <Slide18Eight isActive={currentSlide === 26 + 34} />
-        <Slide18Nine isActive={currentSlide === 26 + 35} />
-        <Slide18Ten isActive={currentSlide === 26 + 36} />
-        <Slide18Eleven isActive={currentSlide === 26 + 37} />
+        <Slide18Eight isActive={currentSlide === 7 + 26 + 34} />
+        <Slide18Nine isActive={currentSlide === 7 + 26 + 35} />
+        <Slide18Ten isActive={currentSlide === 7 + 26 + 36} />
+        <Slide18Eleven isActive={currentSlide === 7 + 26 + 37} />
 
-        <Slide17Four isActive={currentSlide === 27 + 37} />
+        <Slide17Four isActive={currentSlide === 7 + 27 + 37} />
 
         {/* Slide 19 */}
-        <Slide19 isActive={currentSlide === 37 + 28} />
+        <Slide19 isActive={currentSlide === 7 + 37 + 28} />
 
         {/* Slide 20 */}
-        <Slide20 isActive={currentSlide === 37 + 29} />
+        <Slide20 isActive={currentSlide === 7 + 37 + 29} />
 
         {/* Slide 21 */}
-        <Slide21 isActive={currentSlide === 37 + 30} />
+        <Slide21 isActive={currentSlide === 7 + 37 + 30} />
 
         {/* Slide 22 */}
-        <Slide22 isActive={currentSlide === 37 + 31} />
-        <Slide20One isActive={currentSlide === 38 + 31} />
+        <Slide22 isActive={currentSlide === 7 + 37 + 31} />
+        <Slide20One isActive={currentSlide === 7 + 38 + 31} />
 
         {/* Slide 23 */}
-        <Slide23 isActive={currentSlide === 38 + 32} />
+        <Slide23 isActive={currentSlide === 7 + 38 + 32} />
 
         {/* Slide 23 */}
-        <Slide23_2 isActive={currentSlide === 38 + 33} />
+        <Slide23_2 isActive={currentSlide === 7 + 38 + 33} />
 
         {/* Slide 24 */}
-        <Slide24 isActive={currentSlide === 38 + 34} />
+        <Slide24 isActive={currentSlide === 7 + 38 + 34} />
 
         {/* Security Scenarios */}
-        <Slide25 isActive={currentSlide === 73} />
-        <Slide26 isActive={currentSlide === 74} />
-        <Slide27 isActive={currentSlide === 75} />
-        <Slide28 isActive={currentSlide === 76} />
-        <Slide29 isActive={currentSlide === 77} />
-        <Slide30 isActive={currentSlide === 78} />
-        <Slide31 isActive={currentSlide === 79} />
-        <Slide32 isActive={currentSlide === 80} />
-        <Slide33 isActive={currentSlide === 81} />
-        <Slide34 isActive={currentSlide === 82} />
-        <Slide35 isActive={currentSlide === 83} />
-        <Slide36 isActive={currentSlide === 84} />
-        <Slide37 isActive={currentSlide === 85} />
-        <Slide38 isActive={currentSlide === 86} />
-        <Slide39 isActive={currentSlide === 87} />
-        <Slide40 isActive={currentSlide === 88} />
-        <Slide41 isActive={currentSlide === 89} />
-        <Slide42 isActive={currentSlide === 90} />
-        <Slide43 isActive={currentSlide === 91} />
-        <Slide44 isActive={currentSlide === 92} />
+        <Slide25 isActive={currentSlide === 7 + 73} />
+        <Slide26 isActive={currentSlide === 7 + 74} />
+        <Slide27 isActive={currentSlide === 7 + 75} />
+        <Slide28 isActive={currentSlide === 7 + 76} />
+        <Slide29 isActive={currentSlide === 7 + 77} />
+        <Slide30 isActive={currentSlide === 7 + 78} />
+        <Slide31 isActive={currentSlide === 7 + 79} />
+        <Slide32 isActive={currentSlide === 7 + 80} />
+        <Slide33 isActive={currentSlide === 7 + 81} />
+        <Slide34 isActive={currentSlide === 7 + 82} />
+        <Slide35 isActive={currentSlide === 7 + 83} />
+        <Slide36 isActive={currentSlide === 7 + 84} />
+        <Slide37 isActive={currentSlide === 7 + 85} />
+        <Slide38 isActive={currentSlide === 7 + 86} />
+        <Slide39 isActive={currentSlide === 7 + 87} />
+        <Slide40 isActive={currentSlide === 7 + 88} />
+        <Slide41 isActive={currentSlide === 7 + 89} />
+        <Slide42 isActive={currentSlide === 7 + 90} />
+        <Slide43 isActive={currentSlide === 7 + 91} />
+        <Slide44 isActive={currentSlide === 7 + 92} />
         {/* Module 1 */}
-        <Slide45A isActive={currentSlide === 93} />
-        <Slide45B isActive={currentSlide === 94} />
-        <Slide45C isActive={currentSlide === 95} />
-        <Slide45D isActive={currentSlide === 96} />
-        <Slide45E isActive={currentSlide === 97} />
-        <Slide45F isActive={currentSlide === 98} />
+        <Slide45A isActive={currentSlide === 7 + 93} />
+        <Slide45B isActive={currentSlide === 7 + 94} />
+        <Slide45C isActive={currentSlide === 7 + 95} />
+        <Slide45D isActive={currentSlide === 7 + 96} />
+        <Slide45E isActive={currentSlide === 7 + 97} />
+        <Slide45F isActive={currentSlide === 7 + 98} />
         {/* Module 2 */}
-        <Slide46A isActive={currentSlide === 99} />
-        <Slide46B isActive={currentSlide === 100} />
-        <Slide46C isActive={currentSlide === 101} />
-        <Slide46D isActive={currentSlide === 102} />
-        <Slide46E isActive={currentSlide === 103} />
-        <Slide46F isActive={currentSlide === 104} />
+        <Slide46A isActive={currentSlide === 7 + 99} />
+        <Slide46B isActive={currentSlide === 7 + 100} />
+        <Slide46C isActive={currentSlide === 7 + 101} />
+        <Slide46D isActive={currentSlide === 7 + 102} />
+        <Slide46E isActive={currentSlide === 7 + 103} />
+        <Slide46F isActive={currentSlide === 7 + 104} />
         {/* Module 3 */}
-        <Slide47A isActive={currentSlide === 105} />
-        <Slide47B isActive={currentSlide === 106} />
-        <Slide47C isActive={currentSlide === 107} />
-        <Slide47D isActive={currentSlide === 108} />
-        <Slide47E isActive={currentSlide === 109} />
+        <Slide47A isActive={currentSlide === 7 + 105} />
+        <Slide47B isActive={currentSlide === 7 + 106} />
+        <Slide47C isActive={currentSlide === 7 + 107} />
+        <Slide47D isActive={currentSlide === 7 + 108} />
+        <Slide47E isActive={currentSlide === 7 + 109} />
         {/* Module 4 */}
-        <Slide48A isActive={currentSlide === 110} />
-        <Slide48B isActive={currentSlide === 111} />
-        <Slide48C isActive={currentSlide === 112} />
-        <Slide48D isActive={currentSlide === 113} />
-        <Slide48E isActive={currentSlide === 114} />
+        <Slide48A isActive={currentSlide === 7 + 110} />
+        <Slide48B isActive={currentSlide === 7 + 111} />
+        <Slide48C isActive={currentSlide === 7 + 112} />
+        <Slide48D isActive={currentSlide === 7 + 113} />
+        <Slide48E isActive={currentSlide === 7 + 114} />
         {/* Module 5 */}
-        <Slide49A isActive={currentSlide === 115} />
-        <Slide49B isActive={currentSlide === 116} />
-        <Slide49C isActive={currentSlide === 117} />
-        <Slide49D isActive={currentSlide === 118} />
-        <Slide49E isActive={currentSlide === 119} />
-        <Slide49F isActive={currentSlide === 120} />
+        <Slide49A isActive={currentSlide === 7 + 115} />
+        <Slide49B isActive={currentSlide === 7 + 116} />
+        <Slide49C isActive={currentSlide === 7 + 117} />
+        <Slide49D isActive={currentSlide === 7 + 118} />
+        <Slide49E isActive={currentSlide === 7 + 119} />
+        <Slide49F isActive={currentSlide === 7 + 120} />
       </div>
     </div>
   );
