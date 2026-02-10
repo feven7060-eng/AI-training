@@ -86,6 +86,34 @@ import Slide41 from './slides/Slide41';
 import Slide42 from './slides/Slide42';
 import Slide43 from './slides/Slide43';
 import Slide44 from './slides/Slide44';
+import Slide45A from './slides/Slide45A';
+import Slide45B from './slides/Slide45B';
+import Slide45C from './slides/Slide45C';
+import Slide45D from './slides/Slide45D';
+import Slide45E from './slides/Slide45E';
+import Slide45F from './slides/Slide45F';
+import Slide46A from './slides/Slide46A';
+import Slide46B from './slides/Slide46B';
+import Slide46C from './slides/Slide46C';
+import Slide46D from './slides/Slide46D';
+import Slide46E from './slides/Slide46E';
+import Slide46F from './slides/Slide46F';
+import Slide47A from './slides/Slide47A';
+import Slide47B from './slides/Slide47B';
+import Slide47C from './slides/Slide47C';
+import Slide47D from './slides/Slide47D';
+import Slide47E from './slides/Slide47E';
+import Slide48A from './slides/Slide48A';
+import Slide48B from './slides/Slide48B';
+import Slide48C from './slides/Slide48C';
+import Slide48D from './slides/Slide48D';
+import Slide48E from './slides/Slide48E';
+import Slide49A from './slides/Slide49A';
+import Slide49B from './slides/Slide49B';
+import Slide49C from './slides/Slide49C';
+import Slide49D from './slides/Slide49D';
+import Slide49E from './slides/Slide49E';
+import Slide49F from './slides/Slide49F';
 import Slide17Two from './slides/Slide17Two';
 import Slide17Three from './slides/Slide17Three';
 import Slide17Four from './slides/Slide17Four';
@@ -101,7 +129,7 @@ import Slide18Ten from './slides/Slide18Ten';
 import Slide18Eleven from './slides/Slide18Eleven';
 import Slide20One from './slides/Slide22One';
 
-const TOTAL_SLIDES = 92;
+const TOTAL_SLIDES = 120;
 
 export default function PresentationPage() {
   const [currentSlide, setCurrentSlide] = useState(1);
@@ -351,6 +379,39 @@ export default function PresentationPage() {
         <Slide42 isActive={currentSlide === 90} />
         <Slide43 isActive={currentSlide === 91} />
         <Slide44 isActive={currentSlide === 92} />
+        {/* Module 1 */}
+        <Slide45A isActive={currentSlide === 93} />
+        <Slide45B isActive={currentSlide === 94} />
+        <Slide45C isActive={currentSlide === 95} />
+        <Slide45D isActive={currentSlide === 96} />
+        <Slide45E isActive={currentSlide === 97} />
+        <Slide45F isActive={currentSlide === 98} />
+        {/* Module 2 */}
+        <Slide46A isActive={currentSlide === 99} />
+        <Slide46B isActive={currentSlide === 100} />
+        <Slide46C isActive={currentSlide === 101} />
+        <Slide46D isActive={currentSlide === 102} />
+        <Slide46E isActive={currentSlide === 103} />
+        <Slide46F isActive={currentSlide === 104} />
+        {/* Module 3 */}
+        <Slide47A isActive={currentSlide === 105} />
+        <Slide47B isActive={currentSlide === 106} />
+        <Slide47C isActive={currentSlide === 107} />
+        <Slide47D isActive={currentSlide === 108} />
+        <Slide47E isActive={currentSlide === 109} />
+        {/* Module 4 */}
+        <Slide48A isActive={currentSlide === 110} />
+        <Slide48B isActive={currentSlide === 111} />
+        <Slide48C isActive={currentSlide === 112} />
+        <Slide48D isActive={currentSlide === 113} />
+        <Slide48E isActive={currentSlide === 114} />
+        {/* Module 5 */}
+        <Slide49A isActive={currentSlide === 115} />
+        <Slide49B isActive={currentSlide === 116} />
+        <Slide49C isActive={currentSlide === 117} />
+        <Slide49D isActive={currentSlide === 118} />
+        <Slide49E isActive={currentSlide === 119} />
+        <Slide49F isActive={currentSlide === 120} />
       </div>
     </div>
   );
