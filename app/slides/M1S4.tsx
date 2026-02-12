@@ -15,7 +15,7 @@ export default function M1S4({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 4: Azure OpenAI (Gov Cloud) – The Secure Vault
+                             4: Azure OpenAI (Gov Cloud) – The Secure Vault
                         </h2>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

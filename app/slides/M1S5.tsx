@@ -15,7 +15,7 @@ export default function M1S5({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 5: Scenario A – High-Stakes Speechwriting
+                             5: Scenario A – High-Stakes Speechwriting
                         </h2>
 
                         <div className="bg-blue-50 p-6 rounded-2xl border-l-8 border-blue-600 mb-6">

@@ -15,7 +15,7 @@ export default function M2S4({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 4: Scenario A – Protecting Legal Integrity
+                             4: Scenario A – Protecting Legal Integrity
                         </h2>
 
                         <div className="bg-blue-50 p-6 rounded-2xl border-l-8 border-blue-600 mb-8">

@@ -15,7 +15,7 @@ export default function M2S2({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 2: DeepL – The Scholar of Precision
+                             2: DeepL – The Scholar of Precision
                         </h2>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

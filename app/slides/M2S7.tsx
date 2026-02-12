@@ -22,7 +22,7 @@ export default function M2S7({ isActive }: { isActive: boolean }) {
                         className="max-w-4xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-8">
-                            Slide 7: Implementation Checklist: Sovereignty & Safety
+                             7: Implementation Checklist: Sovereignty & Safety
                         </h2>
 
                         <div className="bg-white p-8 rounded-3xl shadow-2xl border-t-8 border-cyan-500 text-left">

@@ -15,7 +15,7 @@ export default function M1S2({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 2: ChatGPT (GPT-5.2) – The Engine of Ideation
+                             2: ChatGPT (GPT-5.2) – The Engine of Ideation
                         </h2>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

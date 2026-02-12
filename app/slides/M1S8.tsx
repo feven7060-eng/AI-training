@@ -23,7 +23,7 @@ export default function M1S8({ isActive }: { isActive: boolean }) {
                         className="max-w-4xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-8">
-                            Slide 8: Implementation Checklist: Security & Integrity
+                             8: Implementation Checklist: Security & Integrity
                         </h2>
 
                         <div className="bg-white p-8 rounded-3xl shadow-2xl border-t-8 border-orange-500 text-left">

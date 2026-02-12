@@ -15,7 +15,7 @@ export default function M1S6({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 6: Scenario B – Multilingual "Transcreation"
+                             6: Scenario B – Multilingual "Transcreation"
                         </h2>
 
                         <div className="bg-emerald-50 p-6 rounded-2xl border-l-8 border-emerald-600 mb-6">

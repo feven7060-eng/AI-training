@@ -15,7 +15,7 @@ export default function M1S1({ isActive }: { isActive: boolean }) {
                         className="max-w-4xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-8 text-center">
-                            Slide 1: Module Objective
+                             1: Module Objective
                         </h2>
 
                         <div className="bg-white p-8 rounded-3xl shadow-2xl border-t-8 border-blue-600 mb-8">

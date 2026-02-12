@@ -15,7 +15,7 @@ export default function M2S6({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 6: Scenario C – Real-Time Voice Interpretation
+                             6: Scenario C – Real-Time Voice Interpretation
                         </h2>
 
                         <div className="bg-indigo-50 p-6 rounded-2xl border-l-8 border-indigo-600 mb-8">

@@ -15,7 +15,7 @@ export default function M1S7({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 7: Scenario C – Red-Teaming & Risk Mitigation
+                             7: Scenario C – Red-Teaming & Risk Mitigation
                         </h2>
 
                         <div className="bg-red-50 p-6 rounded-2xl border-l-8 border-red-600 mb-6">

@@ -15,7 +15,7 @@ export default function M2S3({ isActive }: { isActive: boolean }) {
                         className="max-w-5xl w-full"
                     >
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-800 mb-6 text-center">
-                            Slide 3: Microsoft Translator – The Global Connector
+                             3: Microsoft Translator – The Global Connector
                         </h2>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
