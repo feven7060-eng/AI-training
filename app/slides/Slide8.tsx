@@ -24,7 +24,7 @@ export default function Slide8({ isActive }: { isActive: boolean }) {
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="mb-8 md:mb-12"
+              className="mb-4 md:mb-6"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-700 mb-3 md:mb-4">
                 Phishing Practice
@@ -42,7 +42,7 @@ export default function Slide8({ isActive }: { isActive: boolean }) {
               whileHover={{ scale: 1.02 }}
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}
-              className="relative mb-8 md:mb-12"
+              className="relative mb-4 md:mb-6"
             >
               <a 
                 href="https://phishing-exam-eaii-coss.vercel.app/" 

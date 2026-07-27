@@ -73,35 +73,35 @@ export default function Slide3({ isActive }: { isActive: boolean }) {
       <div className="h-full flex flex-col">
         <SlideHeader />
         
-        <div className="flex-1 px-4 md:px-8 py-6 md:py-10">
+        <div className="flex-1 px-4 md:px-8 py-3 md:py-5">
           <div className="max-w-7xl mx-auto h-full flex flex-col">
             {/* Title Section */}
             <motion.div
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="text-center mb-8 md:mb-12"
+              className="text-center mb-4 md:mb-6"
             >
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-700 mb-3 md:mb-4">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-blue-700 mb-2 md:mb-3">
                 Threat Categories
               </h2>
-              <p className="text-lg md:text-xl lg:text-2xl text-gray-700">
+              <p className="text-base md:text-lg lg:text-xl text-gray-700">
                 Understanding different types of cybersecurity threats and their characteristics
               </p>
             </motion.div>
 
             {/* Threat Cards in Single Line */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8 }}
-              className="mb-8 md:mb-12"
+              className="mb-4 md:mb-6"
             >
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 md:gap-4">
                 {threatCategories.map((threat, index) => (
                   <motion.button
                     key={threat.id}
-                    onClick={() => setSelectedThreat(2)}
+                    onClick={() => setSelectedThreat(threat.id)}
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.3, delay: index * 0.05 }}
@@ -148,7 +148,7 @@ export default function Slide3({ isActive }: { isActive: boolean }) {
                   className="flex-1 overflow-hidden"
                 >
                   <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-gray-200 h-full">
-                    <div className="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-8 mb-6">
+                    <div className="flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-5 mb-6">
                       {/* Left: Icon and Basic Info */}
                       <div className="flex items-center space-x-4 md:space-x-6">
                         <div className={`p-4 rounded-xl ${
@@ -186,7 +186,7 @@ export default function Slide3({ isActive }: { isActive: boolean }) {
                     </div>
                     
                     {/* Detailed Information */}
-                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
+                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-5">
                       {/* Main Description */}
                       <div className="lg:col-span-2">
                         <h4 className="text-xl font-bold text-gray-800 mb-3 flex items-center">
@@ -198,8 +198,8 @@ export default function Slide3({ isActive }: { isActive: boolean }) {
                         </p>
                       </div>
                       
-                      {/* Examples & Impact */}
-                      <div className="space-y-6">
+                      {/* Examples, Impact & Prevention */}
+                      <div className="space-y-4">
                         {/* Examples */}
                         <div>
                           <h4 className="text-lg font-bold text-gray-800 mb-2 flex items-center">
@@ -214,7 +214,24 @@ export default function Slide3({ isActive }: { isActive: boolean }) {
                             ))}
                           </div>
                         </div>
-                      
+
+                        {/* Impact */}
+                        <div>
+                          <h4 className="text-lg font-bold text-gray-800 mb-2 flex items-center">
+                            <i className="fas fa-exclamation-triangle text-orange-600 mr-2"></i>
+                            Impact
+                          </h4>
+                          <p className="text-sm text-gray-600">{threatCategories[selectedThreat - 1].impact}</p>
+                        </div>
+
+                        {/* Prevention */}
+                        <div>
+                          <h4 className="text-lg font-bold text-gray-800 mb-2 flex items-center">
+                            <i className="fas fa-shield-alt text-green-600 mr-2"></i>
+                            Prevention
+                          </h4>
+                          <p className="text-sm text-gray-600">{threatCategories[selectedThreat - 1].prevention}</p>
+                        </div>
                       </div>
                     </div>
                   </div>

@@ -12,14 +12,14 @@ export default function Slide4({ isActive }: { isActive: boolean }) {
       <div className="h-full flex flex-col bg-gradient-to-b from-white to-red-50">
         <SlideHeader />
         
-        <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 py-8 md:py-12">
+        <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 py-4 md:py-6">
           <div className="text-center max-w-4xl mx-auto">
             {/* Animated Main Content */}
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
-              className="mb-8 md:mb-12 lg:mb-16"
+              className="mb-4 md:mb-6 lg:mb-16"
             >
               <div className="relative">
                 {/* Floating People Icon */}

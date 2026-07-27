@@ -93,10 +93,10 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
             </svg>
 
             {/* Human Circle (Bottom Left - Fixed Position) */}
-            <button 
-              onClick={() => setActiveElement('tech')}
+            <button
+              onClick={() => setActiveElement('human')}
               className={`absolute left-[25%] top-[75%] transform -translate-x-1/2 -translate-y-1/2 z-10 w-20 h-20 rounded-full flex items-center justify-center cursor-pointer transition-all duration-500 hover:scale-110 ${
-                activeElement === 'human' 
+                activeElement === 'human'
                   ? 'bg-blue-500 border-4 border-blue-700 shadow-2xl animate-pulse' 
                   : 'bg-blue-100 border-4 border-blue-400 shadow-lg'
               }`}
@@ -121,10 +121,10 @@ export default function Slide1({ isActive }: { isActive: boolean }) {
             </button>
 
             {/* Policy Circle (Top Center) */}
-            <button 
-              onClick={() => setActiveElement('tech')}
+            <button
+              onClick={() => setActiveElement('policy')}
               className={`absolute left-[50%] top-[25%] transform -translate-x-1/2 -translate-y-1/2 z-10 w-20 h-20 rounded-full flex items-center justify-center cursor-pointer transition-all duration-500 hover:scale-110 ${
-                activeElement === 'policy' 
+                activeElement === 'policy'
                   ? 'bg-purple-500 border-4 border-purple-700 shadow-2xl animate-pulse' 
                   : 'bg-purple-100 border-4 border-purple-400 shadow-lg'
               }`}

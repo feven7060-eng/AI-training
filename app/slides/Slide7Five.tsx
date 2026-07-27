@@ -68,13 +68,13 @@ export default function Slide7Five({ isActive }: { isActive: boolean }) {
       <div className="h-full flex flex-col">
         <SlideHeader />
         
-        <div className="flex-1 px-4 md:px-8 py-6 md:py-10">
+        <div className="flex-1 px-4 md:px-8 py-3 md:py-5">
           <div className="max-w-7xl mx-auto h-full flex flex-col justify-center">
             {/* Title Section */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              className="text-center mb-8 md:mb-12"
+              className="text-center mb-4 md:mb-6"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-700 mb-3 md:mb-4">
                 Phishing Types
@@ -86,12 +86,12 @@ export default function Slide7Five({ isActive }: { isActive: boolean }) {
 
             {/* Type Selection */}
             <motion.div 
-              className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4 mb-8 md:mb-12"
+              className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4 mb-4 md:mb-6"
             >
               {phishingTypes.map((type, index) => (
                 <motion.button
                   key={type.id}
-                  onClick={() => setSelectedType(4)}
+                  onClick={() => setSelectedType(index)}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center p-4 rounded-xl transition-all duration-300 ${

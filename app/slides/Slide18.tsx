@@ -12,8 +12,8 @@ const executiveStats = [
     icon: "fa-chart-line",
     color: "#d32f2f",
     stats: [
-      { value: "85%", description: "of executives have used public LLMs for work-related tasks", size: 50 },
-      { value: "63%", description: "admitted inputting potentially sensitive company information", size: 75 }
+      { value: "85%", description: "of executives have used public LLMs for work-related tasks", size: 36 },
+      { value: "63%", description: "admitted inputting potentially sensitive company information", size: 48 }
     ]
   },
   {
@@ -22,8 +22,8 @@ const executiveStats = [
     icon: "fa-clock",
     color: "#0056b3",
     stats: [
-      { value: "3.5x", description: "Faster executive decision-making using LLMs", size: 50 },
-      { value: "40%", description: "Higher likelihood of data leakage at executive level", size: 75 }
+      { value: "3.5x", description: "Faster executive decision-making using LLMs", size: 36 },
+      { value: "40%", description: "Higher likelihood of data leakage at executive level", size: 48 }
     ]
   }
 ];
@@ -125,7 +125,7 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
                       transition: { duration: 0.3 }
                     }}
                     onClick={() => setActiveStat(index)}
-                    className={`bg-white rounded-xl shadow-xl p-8 cursor-pointer transition-all ${
+                    className={`bg-white rounded-xl shadow-xl p-5 cursor-pointer transition-all ${
                       activeStat === index ? 'ring-4' : ''
                     }`}
                     style={{ 
@@ -134,14 +134,14 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
                     }}
                   >
                     {/* Card Header */}
-                    <motion.div 
-                      className="text-center mb-8"
+                    <motion.div
+                      className="text-center mb-4"
                       initial={{ opacity: 0 }}
                       animate={isActive ? { opacity: 1 } : {}}
                       transition={{ duration: 0.5, delay: 0.6 + (index * 0.1) }}
                     >
-                      <motion.i 
-                        className={`fas ${stat.icon} text-5xl mb-4`}
+                      <motion.i
+                        className={`fas ${stat.icon} text-3xl mb-2`}
                         style={{ color: stat.color }}
                         animate={activeStat === index ? { 
                           rotate: [0, 5, -5, 0],
@@ -149,8 +149,8 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
                         } : {}}
                         transition={{ duration: 0.5 }}
                       ></motion.i>
-                      <motion.h4 
-                        className="font-bold text-3xl mb-2"
+                      <motion.h4
+                        className="font-bold text-xl mb-1"
                         style={{ color: stat.color }}
                         animate={activeStat === index ? { 
                           scale: [1, 1.02, 1],
@@ -162,7 +162,7 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
                     </motion.div>
 
                     {/* Statistics */}
-                    <div className="space-y-10">
+                    <div className="space-y-4">
                       {stat.stats.map((item, statIndex) => (
                         <motion.div
                           key={statIndex}
@@ -203,8 +203,8 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
                           </motion.div>
                           
                           {/* Description */}
-                          <motion.p 
-                            className="text-xl text-gray-700 mt-4"
+                          <motion.p
+                            className="text-sm text-gray-700 mt-2"
                             initial={{ opacity: 0 }}
                             animate={isActive ? { opacity: 1 } : {}}
                             transition={{ duration: 0.5, delay: 1.2 + (index * 0.2) + (statIndex * 0.15) }}
@@ -214,8 +214,8 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
 
                           {/* Progress bar for percentage stats */}
                           {item.value.includes('%') && (
-                            <motion.div 
-                              className="mt-6"
+                            <motion.div
+                              className="mt-3"
                               initial={{ scaleX: 0 }}
                               animate={isActive ? { scaleX: 1 } : {}}
                               transition={{ duration: 1.5, delay: 1.5 + (index * 0.3) + (statIndex * 0.2) }}
@@ -255,8 +255,8 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
                     </div>
 
                     {/* Interactive indicator */}
-                    <motion.div 
-                      className="text-center mt-8"
+                    <motion.div
+                      className="text-center mt-3"
                       initial={{ opacity: 0 }}
                       animate={isActive ? { opacity: 1 } : {}}
                       transition={{ duration: 0.5, delay: 2 }}
@@ -280,8 +280,8 @@ export default function Slide18({ isActive }: { isActive: boolean }) {
             </motion.div>
 
             {/* Bottom info bar */}
-            <motion.div 
-              className="mt-8"
+            <motion.div
+              className="mt-3"
               initial={{ opacity: 0, y: 30 }}
               animate={isActive ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 2.5 }}

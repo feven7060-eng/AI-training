@@ -66,21 +66,21 @@ const passwordEssentials = [
   {
     id: 4,
     number: "4",
-    title: "Cracking Comparsion",
+    title: "Cracking Comparison",
     icon: "fa-solid fa-bolt",
     color: "text-red-500",
     bgColor: "bg-red-50",
     borderColor: "border-red-500",
     mainStat: "200+ yrs",
-    subText: "2 hour for 8 character and 200 years for 12+ character",
-    detailedDesc: "Password reuse across multiple accounts creates a single point of failure. If one account is compromised, all accounts with the same password become vulnerable. The average person reuses passwords across 5-10 accounts.",
+    subText: "2 hours for 8 characters vs. 200+ years for 12+ characters",
+    detailedDesc: "Crack time scales dramatically with both length and complexity. An 8-character password can fall in hours, while a 12+ character password with mixed character types can hold out for centuries against the same attack.",
     keyPoints: [
-      "65% of users reuse passwords",
-      "Average user has 100+ accounts",
-      "Data breaches expose 24 billion passwords annually",
-      "Password managers can generate unique passwords"
+      "8 characters: cracked in ~2 hours",
+      "10 characters: cracked in ~2 months",
+      "12 characters: cracked in 200+ years",
+      "14+ characters: cracked in 1 million+ years"
     ],
-    recommendation: "Use long passwords for every account"
+    recommendation: "Combine length and complexity for maximum protection"
   },
   {
     id: 5,
@@ -92,14 +92,14 @@ const passwordEssentials = [
     borderColor: "border-blue-500",
     mainStat: "81%",
     subText: "of breaches involve weak/stolen passwords",
-    detailedDesc: "Password reuse across multiple accounts creates a single point of failure. If one account is compromised, all accounts with the same password become vulnerable. The average person reuses passwords across 5-10 accounts.",
+    detailedDesc: "Weak or stolen passwords remain the single largest contributor to data breaches. Attackers combine leaked credential lists with automated tools to test them against thousands of accounts in minutes.",
     keyPoints: [
-      "65% of users reuse passwords",
-      "Average user has 100+ accounts",
-      "Data breaches expose 24 billion passwords annually",
-      "Password managers can generate unique passwords"
+      "81% of breaches involve weak or stolen passwords",
+      "Credential stuffing reuses leaked password lists at scale",
+      "Multi-factor authentication blocks most automated attacks",
+      "Password managers remove the need to reuse passwords"
     ],
-    recommendation: "Use long passwords for every account"
+    recommendation: "Pair strong passwords with multi-factor authentication"
   }
 ];
 
@@ -113,14 +113,14 @@ export default function Slide12_2Four({ isActive }: { isActive: boolean }) {
       <div className="h-full flex flex-col bg-gradient-to-b from-white to-green-50/20">
         <SlideHeader />
         
-        <div className="flex-1 px-4 md:px-8 py-6 md:py-10">
+        <div className="flex-1 px-4 md:px-8 py-3 md:py-5">
           <div className="max-w-7xl mx-auto h-full flex flex-col justify-center">
             {/* Title Section */}
             <motion.div
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="text-center mb-8 md:mb-12"
+              className="text-center mb-4 md:mb-6"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-700 mb-3 md:mb-4">
                 Password Security Fundamentals
@@ -128,7 +128,7 @@ export default function Slide12_2Four({ isActive }: { isActive: boolean }) {
             </motion.div>
 
             {/* Lock Icon */}
-            <div className="flex justify-center mb-8 md:mb-12">
+            <div className="flex justify-center mb-4 md:mb-6">
               <div className="relative">
                 <i className="fas fa-lock text-6xl md:text-8xl text-blue-600 animate-pulse"></i>
                 <div className="absolute -top-2 -right-2">
@@ -142,12 +142,12 @@ export default function Slide12_2Four({ isActive }: { isActive: boolean }) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="flex justify-center space-x-4 md:space-x-8 mb-8 md:mb-12"
+              className="flex justify-center space-x-4 md:space-x-8 mb-4 md:mb-6"
             >
               {passwordEssentials.map((essential) => (
                 <motion.button
                   key={essential.id}
-                  onClick={() => setSelectedEssential(4)}
+                  onClick={() => setSelectedEssential(essential.id)}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center transition-all duration-300 ${
@@ -175,7 +175,7 @@ export default function Slide12_2Four({ isActive }: { isActive: boolean }) {
             </motion.div>
 
             {/* Essentials Cards - Always Visible */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-10 md:mb-16">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 mb-6 md:mb-8">
               {passwordEssentials.map((essential) => (
                 <motion.div
                   key={essential.id}
@@ -184,7 +184,7 @@ export default function Slide12_2Four({ isActive }: { isActive: boolean }) {
                   transition={{ duration: 0.5, delay: essential.id * 0.1 }}
                   whileHover={{ scale: 1.03 }}
                   className={`${essential.bgColor} rounded-xl p-6 md:p-8 shadow-lg border-t-4 ${essential.borderColor} transition-all ${
-                    selectedEssential === essential.id ? 'ring-2 ring-blue-400 ring-offset-2' : selectedEssential === 4? 'hidden': selectedEssential === 5 && essential.id == 1? 'invisible': selectedEssential === 5 ? "hidden": 'invisible'
+                    selectedEssential === essential.id ? 'ring-2 ring-blue-400 ring-offset-2 scale-105' : ''
                   }`}
                 >
                   <div className="text-center">

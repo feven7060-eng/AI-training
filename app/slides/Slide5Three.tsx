@@ -97,14 +97,14 @@ export default function Slide5Three({ isActive }: { isActive: boolean }) {
       <div className="h-full flex flex-col bg-gradient-to-b from-white to-red-50/20">
         <SlideHeader />
         
-        <div className="flex-1 px-4 md:px-8 py-6 md:py-10">
+        <div className="flex-1 px-4 md:px-8 py-3 md:py-5">
           <div className="max-w-7xl mx-auto h-full flex flex-col justify-center">
             {/* Title Section */}
             <motion.div
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="text-center mb-8 md:mb-12"
+              className="text-center mb-4 md:mb-6"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-700 mb-3 md:mb-4">
                 Phishing Statistics
@@ -119,12 +119,12 @@ export default function Slide5Three({ isActive }: { isActive: boolean }) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="flex justify-center space-x-4 md:space-x-8 mb-8 md:mb-12"
+              className="flex justify-center space-x-4 md:space-x-8 mb-4 md:mb-6"
             >
               {phishingStats.map((stat) => (
                 <motion.button
                   key={stat.id}
-                  onClick={() => setSelectedStat(3)}
+                  onClick={() => setSelectedStat(stat.id)}
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   className={`flex flex-col items-center justify-center transition-all duration-300 ${
@@ -152,7 +152,7 @@ export default function Slide5Three({ isActive }: { isActive: boolean }) {
             </motion.div>
 
             {/* Main Stats Display - Always Visible */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-10 md:mb-16">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 mb-6 md:mb-8">
               {phishingStats.map((stat) => (
                 <motion.div
                   key={stat.id}
