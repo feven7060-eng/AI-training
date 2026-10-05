@@ -6,16 +6,11 @@ import { useState, useEffect, useCallback } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 // Import individual slides
-import Slide1 from './slides/Slide1';
 import Slide1_1 from './slides/Slide1.1';
 import Slide2One from './slides/Slide2One';
 import Slide2Two from './slides/Slide2Two';
 import Slide2Three from './slides/Slide2Three';
 import Slide2Four from './slides/Slide2Four';
-import Slide2_2 from './slides/Slide2.2';
-import Slide2_2One from './slides/Slide2.2One';
-import Slide2_2Two from './slides/Slide2.2Two';
-import Slide2_2Three from './slides/Slide2.2Three';
 import Slide3One from './slides/Slide3One';
 import Slide3Two from './slides/Slide3Two';
 import Slide3Three from './slides/Slide3Three';
@@ -32,7 +27,6 @@ import Slide7Three from './slides/Slide7Three';
 import Slide7Four from './slides/Slide7Four';
 import Slide7Five from './slides/Slide7Five';
 import Slide8 from './slides/Slide8';
-import Slide9One from './slides/Slide9One';
 import Slide9Two from './slides/Slide9Two';
 import Slide9Three from './slides/Slide9Three';
 import Slide12 from './slides/Slide12';
@@ -54,30 +48,6 @@ import Slide22 from './slides/Slide22';
 import Slide23 from './slides/Slide23';
 import Slide23_2 from './slides/Slide23.2';
 import Slide24 from './slides/Slide24';
-import Slide25 from './slides/Slide25';
-import Slide26 from './slides/Slide26';
-import Slide27 from './slides/Slide27';
-import Slide28 from './slides/Slide28';
-import Slide29 from './slides/Slide29';
-import Slide30 from './slides/Slide30';
-import Slide31 from './slides/Slide31';
-import Slide32 from './slides/Slide32';
-import Slide33 from './slides/Slide33';
-import Slide34 from './slides/Slide34';
-import Slide35 from './slides/Slide35';
-import Slide36 from './slides/Slide36';
-import Slide37 from './slides/Slide37';
-import Slide38 from './slides/Slide38';
-import Slide39 from './slides/Slide39';
-import Slide40 from './slides/Slide40';
-import Slide41 from './slides/Slide41';
-import Slide42 from './slides/Slide42';
-import Slide43 from './slides/Slide43';
-import Slide44 from './slides/Slide44';
-import Slide17Two from './slides/Slide17Two';
-import Slide17Three from './slides/Slide17Three';
-import Slide17Four from './slides/Slide17Four';
-import Slide18Two from './slides/Slide18Two';
 import Slide18Three from './slides/Slide18Three';
 import Slide18Four from './slides/Slide18Four';
 import Slide18Five from './slides/Slide18Five';
@@ -87,25 +57,17 @@ import Slide18Eight from './slides/Slide18Eight';
 import Slide18Nine from './slides/Slide18Nine';
 import Slide18Ten from './slides/Slide18Ten';
 import Slide18Eleven from './slides/Slide18Eleven';
-import SlidePromptEngineeringBasics from './slides/SlidePromptEngineeringBasics';
 import Slide20One from './slides/Slide22One';
 
 // Ordered slide list — position in this array is the slide's 1-indexed page number.
 // To add/remove/reorder slides, edit this array only; nothing else needs updating.
 const slides = [
   // Title and Objectives
-  Slide1,
   Slide1_1,
   Slide2One,
   Slide2Two,
   Slide2Three,
   Slide2Four,
-
-  // System Components
-  Slide2_2,
-  Slide2_2One,
-  Slide2_2Two,
-  Slide2_2Three,
 
   // Slide 3 — Social Engineering
   Slide3One,
@@ -117,13 +79,11 @@ const slides = [
   // Slide 4 — Human Hacking
   Slide4,
 
-  // Slide 5
+  // Ransomware demo, then phishing statistics
+  Slide6,
   Slide5One,
   Slide5Two,
   Slide5Three,
-
-  // Slide 6
-  Slide6,
 
   // Slide 7
   Slide7One,
@@ -136,7 +96,6 @@ const slides = [
   Slide8,
 
   // Slide 9 — USB Baiting
-  Slide9One,
   Slide9Two,
   Slide9Three,
 
@@ -159,20 +118,15 @@ const slides = [
   Slide16,
   Slide17,
   Slide18,
-  Slide17Three,
-  Slide18Two,
   Slide18Three,
   Slide18Four,
   Slide18Five,
   Slide18Six,
   Slide18Seven,
-  Slide17Two,
   Slide18Eight,
   Slide18Nine,
   Slide18Ten,
   Slide18Eleven,
-  Slide17Four,
-  SlidePromptEngineeringBasics,
 
   // Slide 19-24
   Slide19,
@@ -183,28 +137,6 @@ const slides = [
   Slide23,
   Slide23_2,
   Slide24,
-
-  // Security Scenarios
-  Slide25,
-  Slide26,
-  Slide27,
-  Slide28,
-  Slide29,
-  Slide30,
-  Slide31,
-  Slide32,
-  Slide33,
-  Slide34,
-  Slide35,
-  Slide36,
-  Slide37,
-  Slide38,
-  Slide39,
-  Slide40,
-  Slide41,
-  Slide42,
-  Slide43,
-  Slide44,
 ];
 
 const TOTAL_SLIDES = slides.length;

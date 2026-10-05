@@ -44,7 +44,7 @@ const attackVectors = [
     title: "Social Media Manipulation",
     icon: "fa-comment-dollar",
     color: "#f57c00",
-    description: "Fake executive posts impacting stock prices, partnerships, or organizational reputation. Often combined with disinformation campaigns.",
+    description: "Fake posts impacting stock prices, partnerships, or organizational reputation. Often combined with disinformation campaigns.",
     statLabel: "Response Time",
     statValue: "Critical",
     statDetail: "minutes matter",
