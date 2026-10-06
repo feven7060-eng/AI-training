@@ -57,6 +57,10 @@ import Slide18Eight from './slides/Slide18Eight';
 import Slide18Nine from './slides/Slide18Nine';
 import Slide18Ten from './slides/Slide18Ten';
 import Slide18Eleven from './slides/Slide18Eleven';
+import SlideAiExampleRyanair from './slides/SlideAiExampleRyanair';
+import SlideAiExampleTahoe from './slides/SlideAiExampleTahoe';
+import SlideAiExampleFacebook from './slides/SlideAiExampleFacebook';
+import SlideAiExampleBing from './slides/SlideAiExampleBing';
 import Slide20One from './slides/Slide22One';
 
 // Ordered slide list — position in this array is the slide's 1-indexed page number.
@@ -127,6 +131,10 @@ const slides = [
   Slide18Nine,
   Slide18Ten,
   Slide18Eleven,
+  SlideAiExampleRyanair,
+  SlideAiExampleTahoe,
+  SlideAiExampleFacebook,
+  SlideAiExampleBing,
 
   // Slide 19-24
   Slide19,
