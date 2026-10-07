@@ -145,7 +145,7 @@ export default function Slide20({ isActive }: { isActive: boolean }) {
                   animate={isActive ? { rotate: [0, 10, -10, 0] } : {}}
                   transition={{ duration: 0.5, delay: 0.3 }}
                 ></motion.i>
-                Executive LLM Security Guidelines
+                LLM Security Guidelines
               </h2>
             </motion.div>
 
@@ -184,7 +184,7 @@ export default function Slide20({ isActive }: { isActive: boolean }) {
                     } : {}}
                   ></motion.i>
                   <h3 className="text-2xl md:text-3xl font-bold" style={{ color: '#0056b3' }}>
-                    Approved Executive Uses
+                    Approved Uses
                   </h3>
                 </motion.div>
 
@@ -337,7 +337,7 @@ export default function Slide20({ isActive }: { isActive: boolean }) {
                     } : {}}
                   ></motion.i>
                   <h3 className="text-2xl md:text-3xl font-bold" style={{ color: '#d32f2f' }}>
-                    Prohibited Executive Uses
+                    Prohibited Uses
                   </h3>
                 </motion.div>
 

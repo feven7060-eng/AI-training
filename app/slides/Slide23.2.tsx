@@ -24,13 +24,30 @@ export default function Slide6({ isActive }: { isActive: boolean }) {
     alternativeEmail: "digital.forensics@security.gov"
   };
 
+  const copyText = (text: string) => {
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(text);
+      return;
+    }
+
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.left = '-9999px';
+    document.body.appendChild(textarea);
+    textarea.select();
+    document.execCommand('copy');
+    document.body.removeChild(textarea);
+  };
+
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText(contactInfo.email);
+    copyText(contactInfo.email);
     alert("Email copied to clipboard!");
   };
 
   const handleCopyPhone = () => {
-    navigator.clipboard.writeText(contactInfo.phone.replace(/\D+/g, ''));
+    copyText(contactInfo.phone.replace(/\D+/g, ''));
     alert("Phone number copied to clipboard!");
   };
 

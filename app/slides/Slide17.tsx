@@ -56,28 +56,12 @@ const executiveRisks = [
   },
   {
     id: 4,
-    title: "Hidden Bugs",
-    icon: "fa-bug",
-    color: "#f57c00",
-    description: "Flaws that look correct at generation but only surface once the AI-generated output is actually used",
-    severity: "High",
-    scenario: "AI-generated code passes a quick review, then fails silently in production under real-world conditions",
-    consequences: [
-      "Production outages",
-      "Data corruption or loss",
-      "Costly late-stage fixes",
-      "Eroded trust in AI-assisted work"
-    ],
-    protection: "Test and review AI-generated output thoroughly before relying on it"
-  },
-  {
-    id: 5,
-    title: "More Than Asked",
+    title: "Excessive Agency or More Than Asked",
     icon: "fa-expand",
     color: "#1976d2",
-    description: "Without clear limits, AI tends to generate more than what was actually requested",
+    description: "The model does more than asked, adding extra output or taking actions it was not given permission to take",
     severity: "High",
-    scenario: "An executive asks for a short summary and gets unrequested recommendations presented as vetted conclusions",
+    scenario: "Someone asks for a short summary and gets unrequested recommendations presented as vetted conclusions",
     consequences: [
       "Unintended scope creep",
       "Decisions based on unvetted additions",
@@ -100,7 +84,7 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
       company: "Fortune 500 Tech",
       year: "2023",
       impact: "$2.1B",
-      description: "Executive shared acquisition targets in public AI, competitor learned and made counter-bid",
+      description: "Someone shared acquisition targets in public AI, competitor learned and made counter-bid",
       lesson: "Never share strategic data with public AI"
     },
     {
@@ -116,7 +100,7 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
       company: "Investment Firm",
       year: "2024",
       impact: "Stock -15%",
-      description: "Fake AI-generated executive statements caused stock price volatility",
+      description: "Fake AI-generated statements caused stock price volatility",
       lesson: "Monitor and quickly respond to fake content"
     }
   ];
@@ -164,7 +148,7 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                   animate={isActive ? { rotate: [0, 10, -10, 0] } : {}}
                   transition={{ duration: 0.5, delay: 0.3 }}
                 ></motion.i>
-                Executive LLM Security
+                LLM Security
               </h2>
               <motion.p 
                 initial={{ opacity: 0 }}
@@ -172,20 +156,20 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="text-lg text-gray-700"
               >
-                Best practices for C-level leaders when using Large Language Models
+                Best practices for using Large Language Models
               </motion.p>
             </motion.div>
 
             {/* Main Content Grid - Uses remaining height efficiently */}
-            <div className="h-full overflow-hidden">
+            <div className="flex-1 min-h-0 flex items-center justify-center">
               {/* Left Column - Risks */}
-              <div className="h-full">
+              <div className="h-[88%] w-[94%] max-w-6xl flex flex-col">
                 {/* Risks Header */}
                 <motion.div 
                   initial={{ scale: 0.9, opacity: 0 }}
                   animate={isActive ? { scale: 1, opacity: 1 } : {}}
                   transition={{ duration: 0.5, delay: 0.3 }}
-                  className="bg-white rounded-xl shadow-lg p-4 m-4"
+                  className="bg-white rounded-xl shadow-lg p-4 md:p-5 h-full min-h-0 flex flex-col"
                 >
                   <motion.h3 
                     initial={{ opacity: 0, y: 20 }}
@@ -201,11 +185,11 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                       } : {}}
                       transition={{ duration: 2, repeat: Infinity, delay: 0.5 }}
                     ></motion.i>
-                    Executive-Specific LLM Risks
+                    Specific LLM Risks
                   </motion.h3>
                   
                   {/* Risk Cards Grid - Compact */}
-                  <div className="grid grid-cols-2 gap-3 mb-4">
+                  <div className="grid grid-cols-2 grid-rows-2 gap-3 flex-1 min-h-0">
                     {executiveRisks.map((risk, index) => (
                       <motion.button
                         key={risk.id}
@@ -228,7 +212,7 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                           transition: { duration: 0.2 }
                         }}
                         whileTap={{ scale: 0.98 }}
-                        className={`h-full p-4 rounded-lg transition-all transform ${
+                        className={`h-full flex items-center justify-center p-3 md:p-4 rounded-lg transition-all transform ${
                           activeRisk === index 
                             ? 'ring-4 shadow-2xl' 
                             : 'shadow-lg hover:shadow-xl'
@@ -241,7 +225,7 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                       >
                         <div className="text-center">
                           <motion.i
-                            className={`fas ${risk.icon} text-3xl mb-2`}
+                            className={`fas ${risk.icon} text-3xl md:text-4xl mb-2`}
                             style={{ color: risk.color }}
                             animate={activeRisk === index ? {
                               rotate: [0, 5, -5, 0],
@@ -250,7 +234,7 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                             transition={{ duration: 0.5 }}
                           ></motion.i>
                           <motion.h4
-                            className="font-bold text-lg mb-2"
+                            className="font-bold text-base md:text-xl mb-2"
                             style={{ color: risk.color }}
                             animate={activeRisk === index ? {
                               scale: [1, 1.02, 1],
@@ -260,7 +244,7 @@ export default function Slide17({ isActive }: { isActive: boolean }) {
                             {risk.title}
                           </motion.h4>
                           <motion.p
-                            className="text-sm text-gray-600 mb-2"
+                            className="text-sm md:text-base text-gray-600 mb-3 max-w-md mx-auto"
                             initial={{ opacity: 0 }}
                             animate={isActive ? { opacity: 1 } : {}}
                             transition={{ duration: 0.5, delay: 0.7 + (index * 0.1) }}

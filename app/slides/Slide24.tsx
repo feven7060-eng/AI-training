@@ -33,7 +33,7 @@ const takeaways = [
 ];
 
 const socialLinks = [
-  { name: "Twitter", icon: "fa-twitter", color: "#1da1f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com/EthiopianAII" },
+  { name: "X", icon: "fa-x-twitter", color: "#000000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://x.com/EthiopianAII" },
   { name: "TikTok", icon: "fa-tiktok", color: "#000000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://www.tiktok.com/tag/eaii" },
   { name: "Facebook", icon: "fa-facebook", color: "#1877f2", href: "https://eaii-coss.vercel.app/api/count?redirect=https://www.facebook.com/ArtificialIntelligenceInstituteOfficial/" },
   { name: "YouTube", icon: "fa-youtube", color: "#ff0000", href: "https://eaii-coss.vercel.app/api/count?redirect=https://www.youtube.com/c/EthiopianArtificialIntelligenceInstitute" },
@@ -212,10 +212,16 @@ export default function Slide27({ isActive }: { isActive: boolean }) {
                       style={{ backgroundColor: `${link.color}15` }}
                       whileHover={{ scale: 1.1 }}
                     >
-                      <i 
-                        className={`fab ${link.icon} text-2xl`}
-                        style={{ color: link.color }}
-                      ></i>
+                      {link.icon === 'fa-x-twitter' ? (
+                        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="currentColor" style={{ color: link.color }} aria-hidden="true">
+                          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                      ) : (
+                        <i
+                          className={`fab ${link.icon} text-2xl`}
+                          style={{ color: link.color }}
+                        ></i>
+                      )}
                     </motion.div>
                     <span className="font-medium text-gray-700">{link.name}</span>
                   </motion.a>

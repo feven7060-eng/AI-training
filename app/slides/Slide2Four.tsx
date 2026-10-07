@@ -99,7 +99,7 @@ export default function Slide2({ isActive }: { isActive: boolean }) {
                 Objectives
               </h2>
               <p className="text-lg md:text-xl lg:text-2xl text-gray-700">
-                Critical Cybersecurity and AI focus areas for executive leadership
+                Critical Cybersecurity and AI focus areas
               </p>
             </motion.div>
 

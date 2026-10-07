@@ -37,7 +37,7 @@ const executiveRules = [
     id: 4,
     number: 4,
     title: "Multi-Person Authorization",
-    description: "Critical decisions based on AI analysis require approval from at least one other executive or subject matter expert.",
+    description: "Critical decisions based on AI analysis require approval from at least one other person or subject matter expert.",
     color: "#7b1fa2",
     icon: "fa-user-group",
     examples: ["CFO + CEO approval", "CTO + Security review", "Legal + Compliance sign-off"]
@@ -105,7 +105,7 @@ export default function Slide19({ isActive }: { isActive: boolean }) {
                   } : {}}
                   transition={{ duration: 2, repeat: Infinity, delay: 0.5 }}
                 ></motion.i>
-                4 Essential Executive LLM Security Rules
+                4 Essential LLM Security Rules
               </h3>
             </motion.div>
 
