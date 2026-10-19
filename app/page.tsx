@@ -46,6 +46,7 @@ import Slide20 from './slides/Slide20';
 import Slide21 from './slides/Slide21';
 import Slide22 from './slides/Slide22';
 import Slide23 from './slides/Slide23';
+import Slide23One from './slides/Slide23One';
 import Slide23_2 from './slides/Slide23.2';
 import Slide24 from './slides/Slide24';
 import Slide18Three from './slides/Slide18Three';
@@ -143,6 +144,7 @@ const slides = [
   Slide22,
   Slide20One,
   Slide23,
+  Slide23One,
   Slide23_2,
   Slide24,
 ];
