@@ -8,19 +8,19 @@ import { useState, useEffect } from 'react';
 const takeaways = [
   {
     id: 1,
-    text: "Human Security Awareness",
+    text: "AI and Drones: Humans Stay in Control",
     icon: "fa-check",
     color: "#388e3c"
   },
   {
     id: 2,
-    text: "Password Security",
+    text: "Advantages of AI in Military Applications",
     icon: "fa-check",
     color: "#388e3c"
   },
   {
     id: 3,
-    text: "AI Risks in Security",
+    text: "AI Security: Hallucination, Bias and Data Leakage",
     icon: "fa-check",
     color: "#388e3c"
   },

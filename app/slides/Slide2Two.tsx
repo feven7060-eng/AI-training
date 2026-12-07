@@ -9,36 +9,36 @@ const objectives = [
   {
     id: 1,
     number: "1",
-    title: "Social Engineering Threats",
-    icon: "fas fa-user-secret",
-    color: "text-green-600",
-    bgColor: "bg-green-50",
-    shortDesc: "Human manipulation techniques exploiting psychology",
-    detailedDesc: "Understand how attackers exploit human psychology through social engineering tactics and learn defense strategies.",
+    title: "Drone Technology and AI",
+    icon: "fas fa-helicopter",
+    color: "text-blue-600",
+    bgColor: "bg-blue-50",
+    shortDesc: "AI fundamentals and AI-enabled drone systems",
+    detailedDesc: "Understand how AI learns, and how it senses, navigates and supports decisions in drones.",
     keyPoints: [
-      "Identify common social engineering tactics",
-      "Recognize psychological triggers used by attackers",
-      "Implement effective security measures",
-      "Establish verification procedures for sensitive requests"
+      "Explain how an AI model learns",
+      "Describe AI-enabled drone architecture",
+      "Distinguish levels of autonomy",
+      "Identify drone security challenges"
     ],
-    stats: "91% of cyber attacks start with social engineering"
+    stats: "Human judgment required (DoDD 3000.09)"
   },
   {
     id: 2,
     number: "2",
-    title: "Password Security",
-    icon: "fas fa-lock",
-    color: "text-red-600",
-    bgColor: "bg-red-50",
-    shortDesc: "Password vulnerabilities and protection strategies",
-    detailedDesc: "Understand how password vulnerabilities are exploited and learn effective protection strategies.",
+    title: "Advantages and Military Applications",
+    icon: "fas fa-chart-line",
+    color: "text-green-600",
+    bgColor: "bg-green-50",
+    shortDesc: "Where AI delivers speed, scale and insight",
+    detailedDesc: "Explore the core advantages of AI with military and civilian examples.",
     keyPoints: [
-      "Recognize weak and reused password patterns",
-      "Apply strong password creation best practices",
-      "Promote multi-factor authentication (MFA)",
-      "Enforce organization-wide password policies"
+      "Describe six core advantages of AI",
+      "Give military and civilian examples",
+      "Explain human-machine teaming",
+      "Know when the benefits are real"
     ],
-    stats: "81% of cyber attacks include exploiting weak passwords"
+    stats: "Up to 40% energy saved (DeepMind, 2016)"
   },
   {
     id: 3,
@@ -47,32 +47,32 @@ const objectives = [
     icon: "fas fa-robot",
     color: "text-blue-600",
     bgColor: "bg-blue-50",
-    shortDesc: "AI security and Leadership decision-makings",
-    detailedDesc: "Explore how AI can endanger and empower leadership decision-making in cybersecurity contexts.",
+    shortDesc: "AI vulnerabilities, threats and safe use",
+    detailedDesc: "Explore how AI can fail or be attacked, and how to use LLMs safely.",
     keyPoints: [
-      "Risk of AI-driven misinformation",
-      "Risk of AI-driven decision-making",
-      "Implementing AI security frameworks",
-      "Establishing verification protocols for AI outputs"
+      "Recognise hallucinations and bias",
+      "Learn from real-world AI failures",
+      "Prevent data leakage through AI tools",
+      "Apply verification rules for AI outputs"
     ],
-    stats: "AI can improve decision accuracy by 40%"
+    stats: "Bias: 34.7% vs 0.8% error (Gender Shades)"
   },
   {
     id: 4,
     number: "4",
-    title: "Dark Side of AI",
+    title: "Deepfakes and Information Warfare",
     icon: "fas fa-skull-crossbones",
     color: "text-red-600",
     bgColor: "bg-red-50",
-    shortDesc: "Deepfake and Impersonation Attacks",
-    detailedDesc: "Delve into the dark side of AI, focusing on deepfake technology and impersonation attacks that threaten cybersecurity.",
+    shortDesc: "Deepfake and impersonation attacks",
+    detailedDesc: "Understand how deepfakes are made, how they threaten security, and how to verify.",
     keyPoints: [
-      "Deepfake generation techniques",
-      "Impersonation attack methods",
-      "Implementing detection tools",
-      "Raising awareness and training"
+      "Explain how deepfake technology works",
+      "Recognise real deepfake incidents",
+      "Identify signs of manipulated media",
+      "Apply out-of-band verification"
     ],
-    stats: "AI-powered attacks have increased by 300% since 2020"
+    stats: "People spot AI faces 48.2% of the time"
   }
 ];
 
@@ -99,7 +99,7 @@ export default function Slide2Two({ isActive }: { isActive: boolean }) {
                 Objectives
               </h2>
               <p className="text-lg md:text-xl lg:text-2xl text-gray-700">
-                Critical Cybersecurity and AI focus areas
+                AI technology, security and deepfake focus areas
               </p>
             </motion.div>
 
@@ -225,7 +225,7 @@ export default function Slide2Two({ isActive }: { isActive: boolean }) {
             >
               <div className="inline-flex items-center text-sm text-gray-500 bg-gray-50 px-4 py-2 rounded-full">
                 <i className="fas fa-mouse-pointer mr-2"></i>
-                <span>Click numbers 1, 2, or 3 to explore each objective</span>
+                <span>Click numbers 1, 2, 3 or 4 to explore each objective</span>
               </div>
             </motion.div>
           </div>

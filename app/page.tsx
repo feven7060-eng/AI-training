@@ -11,33 +11,6 @@ import Slide2One from './slides/Slide2One';
 import Slide2Two from './slides/Slide2Two';
 import Slide2Three from './slides/Slide2Three';
 import Slide2Four from './slides/Slide2Four';
-import Slide3One from './slides/Slide3One';
-import Slide3Two from './slides/Slide3Two';
-import Slide3Three from './slides/Slide3Three';
-import Slide3Four from './slides/Slide3Four';
-import Slide3Five from './slides/Slide3Five';
-import Slide4 from './slides/Slide4';
-import Slide5One from './slides/Slide5One';
-import Slide5Two from './slides/Slide5Two';
-import Slide5Three from './slides/Slide5Three';
-import Slide6 from './slides/Slide6';
-import Slide7One from './slides/Slide7One';
-import Slide7Two from './slides/Slide7Two';
-import Slide7Three from './slides/Slide7Three';
-import Slide7Four from './slides/Slide7Four';
-import Slide7Five from './slides/Slide7Five';
-import Slide8 from './slides/Slide8';
-import Slide9Two from './slides/Slide9Two';
-import Slide9Three from './slides/Slide9Three';
-import Slide12 from './slides/Slide12';
-import Slide12_2One from './slides/Slide12.2One';
-import Slide12_2Two from './slides/Slide12.2Two';
-import Slide12_2Three from './slides/Slide12.2Three';
-import Slide12_2Four from './slides/Slide12.2Four';
-import Slide12_2Five from './slides/Slide12.2Five';
-import Slide13 from './slides/Slide13';
-import Slide14 from './slides/Slide14';
-import Slide15 from './slides/Slide15';
 import Slide16 from './slides/Slide16';
 import Slide17 from './slides/Slide17';
 import Slide18 from './slides/Slide18';
@@ -55,14 +28,16 @@ import Slide18Five from './slides/Slide18Five';
 import Slide18Six from './slides/Slide18Six';
 import Slide18Seven from './slides/Slide18Seven';
 import Slide18Eight from './slides/Slide18Eight';
-import Slide18Nine from './slides/Slide18Nine';
-import Slide18Ten from './slides/Slide18Ten';
 import Slide18Eleven from './slides/Slide18Eleven';
-import SlideAiExampleRyanair from './slides/SlideAiExampleRyanair';
-import SlideAiExampleTahoe from './slides/SlideAiExampleTahoe';
-import SlideAiExampleFacebook from './slides/SlideAiExampleFacebook';
-import SlideAiExampleBing from './slides/SlideAiExampleBing';
 import Slide20One from './slides/Slide22One';
+
+// Expanded AI course (new slides) + trainer notes for original slides
+import './slides/ai/originalNotes';
+import { M1Divider, M1HowLearns, M1StrengthsLimits } from './slides/ai/Module1';
+import { M2Divider, M2Architecture, M2Vision, M2Autonomy, M2AppsWatch, M2AppsHelp, M2AppsTrain, M2Challenges } from './slides/ai/Module2';
+import { M3Divider, M3Advantages, M3Examples, M3Teaming } from './slides/ai/Module3';
+import { M4VerifiedCases, M4Threat1, M4Threat2, M4Threat3 } from './slides/ai/Module4';
+import { M6Forms, M6Timeline, M6Implications, M6Identify } from './slides/ai/Module6';
 
 // Ordered slide list — position in this array is the slide's 1-indexed page number.
 // To add/remove/reorder slides, edit this array only; nothing else needs updating.
@@ -74,78 +49,58 @@ const slides = [
   Slide2Three,
   Slide2Four,
 
-  // Slide 3 — Social Engineering
-  Slide3One,
-  Slide3Two,
-  Slide3Three,
-  Slide3Four,
-  Slide3Five,
+  // Module 1 — AI Fundamentals
+  M1Divider,
+  M1HowLearns,
+  M1StrengthsLimits,
 
-  // Slide 4 — Human Hacking
-  Slide4,
+  // Module 2 — AI and Drone Technology
+  M2Divider,
+  M2Architecture,
+  M2Vision,
+  M2Autonomy,
+  M2AppsWatch,
+  M2AppsHelp,
+  M2AppsTrain,
+  M2Challenges,
 
-  // Ransomware demo, then phishing statistics
-  Slide6,
-  Slide5One,
-  Slide5Two,
-  Slide5Three,
+  // Module 3 — Advantages and Military Applications
+  M3Divider,
+  M3Advantages,
+  M3Examples,
+  M3Teaming,
 
-  // Slide 7
-  Slide7One,
-  Slide7Two,
-  Slide7Three,
-  Slide7Four,
-  Slide7Five,
-
-  // Slide 8
-  Slide8,
-
-  // Slide 9 — USB Baiting
-  Slide9Two,
-  Slide9Three,
-
-  // Slide 12
-  Slide12,
-
-  // Slide 12.2
-  Slide12_2One,
-  Slide12_2Two,
-  Slide12_2Three,
-  Slide12_2Four,
-  Slide12_2Five,
-
-  // Slide 13-15
-  Slide13,
-  Slide14,
-  Slide15,
-
-  // Slide 16-18
+  // Module 4 — AI Security
   Slide16,
   Slide17,
   Slide18,
   Slide18Three,
+  M4Threat1,
   Slide18Four,
   Slide18Five,
   Slide18Six,
   Slide18Seven,
   Slide18Eight,
-  Slide18Nine,
-  Slide18Ten,
   Slide18Eleven,
-  SlideAiExampleRyanair,
-  SlideAiExampleTahoe,
-  SlideAiExampleFacebook,
-  SlideAiExampleBing,
-
-  // Slide 19-24
+  M4Threat2,
+  M4Threat3,
+  M4VerifiedCases,
   Slide19,
   Slide20,
+
+  // Module 6 — Deepfakes and Information Warfare
   Slide21,
+  M6Forms,
   Slide22,
   Slide20One,
+  M6Timeline,
+  M6Implications,
   Slide23,
+  M6Identify,
   Slide23One,
   Slide23_2,
+
+  // Closing
   Slide24,
 ];
 
@@ -155,18 +110,20 @@ export default function PresentationPage() {
   const [currentSlide, setCurrentSlide] = useState(1);
   const [touchStart, setTouchStart] = useState(0);
   const [touchEnd, setTouchEnd] = useState(0);
+  const [showNotes, setShowNotes] = useState(false);
+  const currentNotes = (slides[currentSlide - 1] as unknown as { notes?: string } | undefined)?.notes;
 
   // Handle keyboard navigation
   const handleNext = useCallback(() => {
-    if (currentSlide < TOTAL_SLIDES) {
-      setCurrentSlide(prev => prev + 1);
-    }
+    const step = new CustomEvent('slide-step-next', { cancelable: true });
+    if (!window.dispatchEvent(step) || currentSlide >= TOTAL_SLIDES) return;
+    setCurrentSlide(prev => Math.min(prev + 1, TOTAL_SLIDES));
   }, [currentSlide]);
 
   const handlePrev = useCallback(() => {
-    if (currentSlide > 1) {
-      setCurrentSlide(prev => prev - 1);
-    }
+    const step = new CustomEvent('slide-step-prev', { cancelable: true });
+    if (!window.dispatchEvent(step) || currentSlide <= 1) return;
+    setCurrentSlide(prev => Math.max(prev - 1, 1));
   }, [currentSlide]);
 
   const goToSlide = (slideNumber: number) => {
@@ -184,6 +141,9 @@ export default function PresentationPage() {
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
+      } else if ((e.key === 'n' || e.key === 'N') && !(e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement)) {
+        // Trainer notes toggle (ignored while typing in a slide's input, e.g. the password tester)
+        setShowNotes(prev => !prev);
       }
     };
 
@@ -244,6 +204,19 @@ export default function PresentationPage() {
       <div className="fixed top-6 right-6 md:top-8 md:right-8 z-50 px-3 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-gray-300 text-gray-700 text-sm md:text-base font-medium">
         {currentSlide} / {TOTAL_SLIDES}
       </div>
+
+      {/* Trainer notes panel — press N to toggle */}
+      {showNotes && (
+        <div className="fixed bottom-0 inset-x-0 z-50 max-h-[40vh] overflow-y-auto bg-slate-900/95 text-white px-6 md:px-12 py-4 shadow-2xl border-t-4 border-emerald-500">
+          <div className="flex items-center justify-between mb-2">
+            <div className="text-xs font-bold tracking-[0.2em] uppercase text-emerald-300">Trainer notes · slide {currentSlide}</div>
+            <button onClick={() => setShowNotes(false)} className="text-slate-300 hover:text-white text-sm" aria-label="Hide trainer notes">
+              Hide (N)
+            </button>
+          </div>
+          <p className="text-sm md:text-base leading-relaxed whitespace-pre-line">{currentNotes ?? 'No notes for this slide.'}</p>
+        </div>
+      )}
 
       {/* Slides Container */}
       <div className="w-full h-screen overflow-hidden relative">
