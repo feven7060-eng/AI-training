@@ -9,24 +9,44 @@ const objectives = [
   {
     id: 1,
     number: "1",
-    title: "Drone Technology and AI",
-    icon: "fas fa-helicopter",
-    color: "text-blue-600",
-    bgColor: "bg-blue-50",
-    shortDesc: "AI fundamentals and AI-enabled drone systems",
-    detailedDesc: "Understand how AI learns, and how it senses, navigates and supports decisions in drones.",
+    title: "AI Fundamentals",
+    label: "Fundamentals",
+    icon: "fas fa-brain",
+    color: "text-indigo-600",
+    bgColor: "bg-indigo-50",
+    shortDesc: "How a model learns, and where it succeeds or fails",
+    detailedDesc: "Build the vocabulary for the rest of the course: how an AI model learns from data, what it does well, and where it fails.",
     keyPoints: [
       "Explain how an AI model learns",
-      "Describe AI-enabled drone architecture",
-      "Distinguish levels of autonomy",
-      "Identify drone security challenges"
+      "Follow the steps from data to deployment",
+      "Describe what AI does well",
+      "Recognise where AI fails"
     ],
-    stats: "Human judgment required (DoDD 3000.09)"
+    stats: "Five steps from data to deployment"
   },
   {
     id: 2,
     number: "2",
+    title: "AI and Drone Technology",
+    label: "Drones",
+    icon: "fas fa-helicopter",
+    color: "text-blue-600",
+    bgColor: "bg-blue-50",
+    shortDesc: "How AI senses, navigates and supports decisions in drones",
+    detailedDesc: "Understand how AI fits inside a drone, how computer vision works, where AI-powered drones help, and how those systems can fail.",
+    keyPoints: [
+      "Describe how AI fits inside a drone system",
+      "Explain computer vision and image recognition",
+      "Give advantages of AI-powered drones",
+      "Identify security and reliability challenges"
+    ],
+    stats: "Human judgment required (DoDD 3000.09)"
+  },
+  {
+    id: 3,
+    number: "3",
     title: "Advantages and Military Applications",
+    label: "Advantages",
     icon: "fas fa-chart-line",
     color: "text-green-600",
     bgColor: "bg-green-50",
@@ -41,9 +61,10 @@ const objectives = [
     stats: "Up to 40% energy saved (DeepMind, 2016)"
   },
   {
-    id: 3,
-    number: "3",
+    id: 4,
+    number: "4",
     title: "Artificial Intelligence Security",
+    label: "Security",
     icon: "fas fa-robot",
     color: "text-blue-600",
     bgColor: "bg-blue-50",
@@ -58,9 +79,10 @@ const objectives = [
     stats: "Bias: 34.7% vs 0.8% error (Gender Shades)"
   },
   {
-    id: 4,
-    number: "4",
+    id: 5,
+    number: "5",
     title: "Deepfakes and Information Warfare",
+    label: "Deepfakes",
     icon: "fas fa-skull-crossbones",
     color: "text-red-600",
     bgColor: "bg-red-50",
@@ -108,7 +130,7 @@ export default function Slide2Three({ isActive }: { isActive: boolean }) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="flex justify-center space-x-4 md:space-x-8 mb-4 md:mb-6"
+              className="flex justify-center gap-2 md:gap-4 mb-4 md:mb-6"
             >
               {objectives.map((objective) => (
                 <motion.button
@@ -134,7 +156,7 @@ export default function Slide2Three({ isActive }: { isActive: boolean }) {
                   <span className={`text-sm md:text-base font-semibold ${
                     selectedObjective === objective.id ? 'text-blue-600' : 'text-gray-600'
                   }`}>
-                    {objective.title.split(' ')[0]}
+                    {objective.label}
                   </span>
                 </motion.button>
               ))}
@@ -225,7 +247,7 @@ export default function Slide2Three({ isActive }: { isActive: boolean }) {
             >
               <div className="inline-flex items-center text-sm text-gray-500 bg-gray-50 px-4 py-2 rounded-full">
                 <i className="fas fa-mouse-pointer mr-2"></i>
-                <span>Click numbers 1, 2, 3 or 4 to explore each objective</span>
+                <span>Click numbers 1 to 5 to explore each objective</span>
               </div>
             </motion.div>
           </div>
